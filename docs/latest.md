@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-11-28 11:41 (JST)
-- 対象: 2026-11-22 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 103件 / 全67誌
+- 生成日時: 2026-11-29 10:16 (JST)
+- 対象: 2026-11-23 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 102件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -18,11 +18,14 @@
 - Rational Information Acquisition Screens — Paul E. Fischer, Mirko S. Heinle, Jung Min Kim, Christina Zhu (2026/11/01) https://doi.org/10.2308/tar-2024-0799
 - Environmental, Social, and Governance Ratings of Environmental, Social, and Governance Index Providers — Sonakshi Agrawal, Lisa Yao Liu, Shivaram Rajgopal, Suhas A. Sridharan, Yifan Yan, Teri Lombardi Yohn (2026/11/01) https://doi.org/10.2308/tar-2023-0522
 
+## Contemporary Accounting Research (ABDC A* / ABS 4)
+
+- Intended and Unintended Consequences of the FASB 's Revised Liability Definition: Evidence From Constructive Obligations — Shannon M. Garavaglia, Cassie A. Mongold, Brian J. White (2026/11/27) https://doi.org/10.1111/1911-3846.70104
+
 ## Review of Accounting Studies (ABDC A* / ABS 4)
 
 - XBRL adoption and SEC monitoring — Minjae Koo, Yinqi Zhang, Meiling Zhao, Yuping Zhao (2026/11/26) https://doi.org/10.1007/s11142-026-10003-2
 - The reversal of gender disparities in the retention and promotion of Big Four auditors — Jade Huayu Chen, Nicholas Hallman, Jayanthi Sunder (2026/11/25) https://doi.org/10.1007/s11142-026-10000-5
-- Disclosing work-from-home flexibility to compete for talent? Evidence from job postings — Charles Ham, Rebecca N. Hann, Wenfeng Wang, Jingwen Yang (2026/11/21) https://doi.org/10.1007/s11142-026-10001-4
 
 ## Accounting Auditing and Accountability Journal (ABDC A* / ABS 3)
 
@@ -51,6 +54,7 @@
 
 ## Journal of Accounting Literature (ABDC A / ABS 3)
 
+- Gender diversity and ESG disclosure: evidence from the corporate governance reforms — Md. Harun Ur Rashid, Shafiqul Alam, Md. Abdul Kaium Masud, Md. Asad Iqbal Chowdhury (2026/12/01) https://doi.org/10.1108/jal-08-2025-0414
 - Internationalising accounting and finance education under conditional globalisation — Rakesh Gupta, Chen Xu (2026/11/27) https://doi.org/10.1108/jal-08-2026-0508
 - Climate change policy and climate risk disclosure: evidence from machine learning and textual analysis — Farhan Hussain, Zhifang Zhou, Tao Zhang (2026/11/26) https://doi.org/10.1108/jal-04-2026-0227
 - Data-driven capability and corporate cost stickiness: evidence from information processing, expectation revision, and governance transparency — Yongbin Cai, Xiaohe Qi, Xitao Ma (2026/11/24) https://doi.org/10.1108/jal-05-2026-0276
@@ -134,9 +138,9 @@
 
 ## Journal of Financial Economics (ABDC A* / ABS 4*)
 
-- Populism, polarization and green investment — Anders Anderson, David T. Robinson (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104404
 - Keep calm and bank on: Bank run risks and the role of public communication — Damiano Sandri, Francesco Grigoli, Yuriy Gorodnichenko, Olivier Coibion (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104417
 - Carbon home bias — Patrick Bolton, Marc Eskildsen, Marcin Kacperczyk (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104402
+- The rise of anti-activist poison pills — Ofer Eldar, Tanja Kirmse, Michael D. Wittry (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104406
 
 ## Review of Financial Studies (ABDC A* / ABS 4)
 
@@ -156,10 +160,10 @@
 
 - Inflation, debt overhang and corporate investment — Biao Chen, Feng Jiao, Junjie Liu, Chuanqian Zhang (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103114
 - Strengthening pledgee rights and stock price crash risk — Chinmoy Ghosh, R. Shruti, M. Thenmozhi (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103116
+- Stabilizing suppliers, hurting customers? The asymmetric role of government procurement under trade uncertainty — Zhen Li, Ruyan Peng, Beibei Wang (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103115
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
 
-- Safe distance to systemic risk — Sylvain Benoit, Renzhi Liu (2026/11/01) https://doi.org/10.1016/j.jbankfin.2026.107865
 - Belief diversity and asset price with wealth constraint — Zhennan Gao, Xu Wei, Xueyong Zhang (2026/11/01) https://doi.org/10.1016/j.jbankfin.2026.107868
 - A new method for asset pricing tests with nontradable factors — Kuntara Pukthuanthong, Richard Roll, Junbo Wang, Tengfei Zhang (2026/11/01) https://doi.org/10.1016/j.jbankfin.2026.107869
 - Structural changes in energy commodity correlations and macroeconomic fundamentals: Advancing risk management in turbulent times — Malvina Marchese, Ioannis Kyriakou, Michael Tamvakis, Francesca Di Iorio (2026/11/01) https://doi.org/10.1016/j.jbankfin.2026.107866
@@ -188,9 +192,6 @@
 ## Finance Research Letters (ABDC A / ABS 2)
 
 - Point-in-Time Retrieval-Augmented Earnings expectations — SeongHyun Kim, SeungBin Hong (2026/12/01) https://doi.org/10.1016/j.frl.2026.111102
-- Human Capital and Municipal Bond Pricing: Evidence from China's College Enrollment Expansion — Yue Fang, Zhenguo Wu (2026/11/01) https://doi.org/10.1016/j.frl.2026.111129
-- Do Climate-Risk Signals Predict ESG ETF Volatility? Evidence from Regularized Panel Machine Learning — Zhida Gao, Wei Kang, Xin Sheng (2026/11/01) https://doi.org/10.1016/j.frl.2026.111122
-- Can objective-oriented intraday weighting improve joint VaR–ES forecasts? Evidence from FZ0-targeted bespoke realized measures — Shang Jin, Zhimin Wu (2026/11/01) https://doi.org/10.1016/j.frl.2026.111094
 - Greener Loans, Hidden Climate Risk — Binghong Li, An Zheng, Yihan Wang (2026/11/01) https://doi.org/10.1016/j.frl.2026.111130
 - Benchmark Composition and Application Sensitivity of Accounting-Based Valuation Residuals — Seongki Lim, Heonsoo Kim (2026/11/01) https://doi.org/10.1016/j.frl.2026.111128
 - Regional Differences in China's Green Bond Pricing: An Empirical Study Based on the Mainland and Hong Kong Markets — YATING DONG, ZHENHUA MAO, KE WANG (2026/11/01) https://doi.org/10.1016/j.frl.2026.111137
@@ -218,3 +219,4 @@
 - Retirement Discourse and Stock Market Uncertainty: Pensions, Stocks and Social Security — Mario A. Ortez, Michael L. Smith, Nicole Olynk Widmar (2026/11/01) https://doi.org/10.1016/j.frl.2026.111154
 - Artificial Intelligence Pilot Zones and Corporate Financing Frictions: Signaling and Liquidity Channels — Changping Lu, Xin Zhang (2026/11/01) https://doi.org/10.1016/j.frl.2026.111152
 - Shock transmission and portfolio trade-offs in ESG–Shariah and Islamic equity markets — Zakaria Boulanouar, Ahmed Ghorbel, Fahmi Ghallabi, Saqib Farid (2026/11/01) https://doi.org/10.1016/j.frl.2026.111150
+- Adjudicated codes hide coder disagreement: Human and LLM coding of board authority — Yohei Koyama (2026/11/01) https://doi.org/10.1016/j.frl.2026.111155
