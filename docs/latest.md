@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-11-29 10:16 (JST)
-- 対象: 2026-11-23 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 102件 / 全67誌
+- 生成日時: 2026-11-30 10:56 (JST)
+- 対象: 2026-11-24 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 97件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -29,6 +29,7 @@
 
 ## Accounting Auditing and Accountability Journal (ABDC A* / ABS 3)
 
+- In the shadow of war: petrol prices, institutional bricolage and defensive responses via disclosures — Monika Łada, Alina Kozarkiewicz, Jim Haslam, Małgorzata Białas (2026/12/01) https://doi.org/10.1108/aaaj-12-2023-6807
 - Implementation of the United Nations Sustainable Development Goals: selected case studies from Pakistan and Chile — Furqan Asad Suhail, Camila Mateluna-Sánchez, Mirna Jabbour, David Gary Yates, Ataur Belal, Sanjay V Lanka (2026/11/30) https://doi.org/10.1108/aaaj-09-2024-7374
 
 ## Auditing: A Journal of Practice and Theory (ABDC A* / ABS 3)
@@ -82,10 +83,6 @@
 
 - Audit time pressure and geographic proximity between audit offices — Kristyn Calabrese, Kimberly S. Krieg (2026/12/01) https://doi.org/10.1016/j.adiac.2026.100909
 
-## Journal of Contemporary Accounting and Economics (ABDC A / ABS 2)
-
-- Can AI disclosure curb managerial myopia? the role of external monitoring — Feng Zhao, Dandan Nan, Yao Wu (2026/11/01) https://doi.org/10.1016/j.jcae.2026.100613
-
 ## Journal of Management Control (ABDC A / ABS 2)
 
 - Exploring motivations, challenges and strategic actions in setting Science-based Targets (SBTs) by New Zealand firms — Hang Pham, Binh Bui, Markus Milne, Michaela Balzarova (2026/11/23) https://doi.org/10.1007/s00187-026-00435-x
@@ -93,7 +90,6 @@
 ## Managerial Auditing Journal (ABDC A / ABS 2)
 
 - How does the net income reconciliation from IFRS to US GAAP affect audit report lag? — Kam-Wah Lai (2026/12/01) https://doi.org/10.1108/maj-04-2026-5419
-- Big 4 office agglomeration and asymmetric pricing dynamics in local audit markets — Xudong Li, Jiaxin Liu (2026/11/24) https://doi.org/10.1108/maj-11-2025-5072
 
 ## Accounting and the Public Interest (ABDC B / ABS 2)
 
@@ -122,7 +118,6 @@
 ## Journal of Accounting & Organizational Change (ABDC B / ABS 2)
 
 - Artificial intelligence as recurring organizational change: accountability and management control challenges across AI waves — Paula Cristina de Almeida Marques, Marcelo de Santana Porte (2026/11/25) https://doi.org/10.1108/jaoc-01-2026-0058
-- From net show to net zero: conceptualising corporate climate accountability — Ayu Aryista Dewi, Made Aristia Prayudi, Hisky Ryan Kawulur, Putu Agus Ardiana (2026/11/24) https://doi.org/10.1108/jaoc-11-2025-0492
 
 ## Journal of Accounting in Emerging Economies (ABDC B / ABS 2)
 
@@ -158,7 +153,6 @@
 
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
-- Inflation, debt overhang and corporate investment — Biao Chen, Feng Jiao, Junjie Liu, Chuanqian Zhang (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103114
 - Strengthening pledgee rights and stock price crash risk — Chinmoy Ghosh, R. Shruti, M. Thenmozhi (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103116
 - Stabilizing suppliers, hurting customers? The asymmetric role of government procurement under trade uncertainty — Zhen Li, Ruyan Peng, Beibei Wang (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103115
 
@@ -178,7 +172,6 @@
 
 ## Pacific Basin Finance Journal (ABDC A / ABS 2)
 
-- Tax enforcement standardization and corporate financialization: Quasi-experimental evidence from China — Meixi Chen, Qiqi Luo, Zhihua Wei, Aimin Zeng (2026/11/01) https://doi.org/10.1016/j.pacfin.2026.103441
 - Information versus pledgeability: AI adoption disclosure and the marginal value of collateral in Bank lending — Suhua Huang, Ruiying Huang, Yuheng Lin, Huanyu Xu, Huanqi Zhan (2026/11/01) https://doi.org/10.1016/j.pacfin.2026.103445
 - Blockchain-enabled supply chain finance on E-commerce platforms: A tripartite evolutionary game analysis — Bao Feng, Jinqiang Yang (2026/11/01) https://doi.org/10.1016/j.pacfin.2026.103439
 - Global index certification, corporate resilience, and downside risk: evidence from MSCI inclusion in China — Zihao Luo, Zhengtao Cheng, Jiahong Yan (2026/11/01) https://doi.org/10.1016/j.pacfin.2026.103443
@@ -192,7 +185,6 @@
 ## Finance Research Letters (ABDC A / ABS 2)
 
 - Point-in-Time Retrieval-Augmented Earnings expectations — SeongHyun Kim, SeungBin Hong (2026/12/01) https://doi.org/10.1016/j.frl.2026.111102
-- Greener Loans, Hidden Climate Risk — Binghong Li, An Zheng, Yihan Wang (2026/11/01) https://doi.org/10.1016/j.frl.2026.111130
 - Benchmark Composition and Application Sensitivity of Accounting-Based Valuation Residuals — Seongki Lim, Heonsoo Kim (2026/11/01) https://doi.org/10.1016/j.frl.2026.111128
 - Regional Differences in China's Green Bond Pricing: An Empirical Study Based on the Mainland and Hong Kong Markets — YATING DONG, ZHENHUA MAO, KE WANG (2026/11/01) https://doi.org/10.1016/j.frl.2026.111137
 - Risk Warning Order and Investment Decisions: Heterogeneous Effects by Financial Literacy — Li Wei, Yang Xue, Qinqin Li, Daojun Zhong (2026/11/01) https://doi.org/10.1016/j.frl.2026.111134
