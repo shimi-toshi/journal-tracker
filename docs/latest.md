@@ -1,6 +1,6 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-03 00:47 (JST)
+- 生成日時: 2026-12-03 01:07 (JST)
 - 対象: 2026-11-27 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 112件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
