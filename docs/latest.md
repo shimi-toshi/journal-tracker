@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-05 11:28 (JST)
-- 対象: 2026-11-29 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 118件 / 全67誌
+- 生成日時: 2026-12-06 10:42 (JST)
+- 対象: 2026-11-30 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 120件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -17,6 +17,7 @@
 
 ## Journal of Accounting Research (ABDC A* / ABS 4*)
 
+- Incentive Effects of Performance Targets: Evidence from the Field — Martin Artz, Jens Böke, Martin Holzhacker, Michal Matějka (2026/12/04) https://doi.org/10.1111/1475-679x.70101
 - Audit Committee Independence and Auditor‐Manager Disputes — SANDRA K. KRONENBERGER, SEBASTIAN KRONENBERGER, MINLEI YE (2026/11/30) https://doi.org/10.1111/1475-679x.70100
 - The Impact of the New Revenue Standard on Accruals Quality: An Analysis of ASC 606 and ASC 340‐40 — Huiyu He (2026/11/30) https://doi.org/10.1111/1475-679x.70094
 
@@ -29,7 +30,6 @@
 - Private Merger Negotiations and Contemporaneous Tax Legislation — Alexander Edwards, Shane Heitzman, Sandy Klasa, Maximillian Todtenhaupt (2026/11/30) https://doi.org/10.1111/1911-3846.70103
 - Financial YouTube Channels and the Capital Markets — Mark Bradshaw, Minjae Koo, Meiling Zhao (2026/11/30) https://doi.org/10.1111/1911-3846.70100
 - Disclosure Uniqueness and Analyst Participation: Evidence From Earnings Conference Calls — Kristian D. Allee, Joe López‐Vilaró, Caleb Rawson (2026/11/30) https://doi.org/10.1111/1911-3846.70105
-- Intended and Unintended Consequences of the FASB 's Revised Liability Definition: Evidence From Constructive Obligations — Shannon M. Garavaglia, Cassie A. Mongold, Brian J. White (2026/11/27) https://doi.org/10.1111/1911-3846.70104
 
 ## Review of Accounting Studies (ABDC A* / ABS 4)
 
@@ -47,6 +47,7 @@
 ## British Accounting Review (ABDC A* / ABS 3)
 
 - Corporate Bond Market Reaction to Firms’ Disclosure of Derivative Usage — Pia Gupta, Jeff J. Wang, Ran Zhao, Lu Zhu (2026/12/01) https://doi.org/10.1016/j.bar.2026.102007
+- Crowding out or crowding in? The relationship between upward and downward accountability in non-profit organizations — Yoshitaka Shirinashihama, Keita Inoue, Masafumi Fujino (2026/12/01) https://doi.org/10.1016/j.bar.2026.102008
 
 ## Journal of Business Finance & Accounting (ABDC A* / ABS 3)
 
@@ -75,7 +76,6 @@
 
 - Privilege or responsibility? Bumiputera control firms and corporate tax avoidance in Malaysia — Balasingham Balachandran, Darniya Prabu, Chwee Ming Tee, Han Zhou, Arfian Erma Zudana (2026/12/07) https://doi.org/10.1108/jal-09-2026-0680
 - Machine learning in accounting research: a systematic literature review and pathways for future research — Krittaya Sangboon, Francis Kofi Andoh-Baidoo (2026/12/04) https://doi.org/10.1108/jal-10-2025-0551
-- Gender diversity and ESG disclosure: evidence from the corporate governance reforms — Md. Harun Ur Rashid, Shafiqul Alam, Md. Abdul Kaium Masud, Md. Asad Iqbal Chowdhury (2026/12/01) https://doi.org/10.1108/jal-08-2025-0414
 
 ## The International Journal of Accounting (ABDC A / ABS 3)
 
@@ -89,6 +89,10 @@
 
 - The Spillover Effect of Dual Holdings on Analysts' Information Environment — Heeick Choi, Sunghoon Joo, SeungWon Lee, Hakjoon Song (2026/12/01) https://doi.org/10.1111/acfi.70314
 - Sustainable Finance Special Issue: A Synthesis of Empirical Evidence and Directions for Future Research — Thanh Huynh, Chelsea Liu, Kelvin J. K. Tan (2026/12/01) https://doi.org/10.1111/acfi.70318
+
+## Advances in Accounting (ABDC A / ABS 2)
+
+- Does mandatory engagement partner rotation affect audit quality? Evidence from the post-form AP era — Henry Jarva, Jenni Jääskö, Ali Nickpour, Petri Sahlström (2027/06/01) https://doi.org/10.1016/j.adiac.2026.100919
 
 ## International Journal of Auditing (ABDC A / ABS 2)
 
@@ -159,7 +163,6 @@
 
 ## Journal of Financial Economics (ABDC A* / ABS 4*)
 
-- The rise of anti-activist poison pills — Ofer Eldar, Tanja Kirmse, Michael D. Wittry (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104406
 - Corporate bond flipping — Stanislava Nikolova, Liying Wang (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104414
 - Market power in small business lending: A two-dimensional bunching approach — Natalie Cox, Ernest Liu, Daniel Morrison, Sergio A. Cristovao Nascimento (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104416
 - FinTech lending to borrowers with no credit history — Laura Chioda, Paul Gertler, Sean Higgins, Paolina C. Medina (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104413
@@ -182,7 +185,7 @@
 
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
-- Stabilizing suppliers, hurting customers? The asymmetric role of government procurement under trade uncertainty — Zhen Li, Ruyan Peng, Beibei Wang (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103115
+- Fiscal incentives and corporate investment: An Euler equation approach with evidence from the CHIPS Act — Meghana Vaidya, Vaibhav Keshav (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103113
 - State-owned enterprises spillover under imperfect competition — Di Yan, Halit Gonenc, Abe de Jong (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103117
 - More robots, lower cost of equity — John Cotter, Thomas Conlon, Baris Ince (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103112
 - Does market disagreement stifle corporate innovation? — Dongxing Jia, Kai Wu, Ting Yang, Yue Zhang (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103108
@@ -207,6 +210,7 @@
 - Narrow framing on fundamentals: Prospect theory and stock returns in India — Misal Singh (2027/01/01) https://doi.org/10.1016/j.pacfin.2026.103447
 - Open government data and professional information production in capital markets — Bing Zhang, Qianyi Liu, Yongzhen Guo (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103453
 - Lost in the hype: how does AI washing affect stock price informativeness? — Youliang Yan, Lin Hu, Zhibo Zhou (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103452
+- Patient capital and executive opportunistic share reductions: Evidence from China — Chengben Wang, Jiaqi Zhao, Guangcai Wan (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103454
 - Earnings news cycles and market return predictability: Evidence from China — Chen Meng, Youyan Tao, Haibing Shu (2026/11/01) https://doi.org/10.1016/j.pacfin.2026.103449
 - Crypto salience and trading of institutional and individual investors — Lingyu Li, Xiao Li (2026/11/01) https://doi.org/10.1016/j.pacfin.2026.103451
 
@@ -234,7 +238,8 @@
 - Government-backed institutional investors curb AI washing: Evidence from China’s Social Security Fund — Hui Sun, Caimeng Wang, Zeyu Wang, Xiaoyan Peng (2026/12/01) https://doi.org/10.1016/j.frl.2026.111135
 - Digital disclosure and corporate financialization: Why measurement and within-firm variation matter — Yundan Guo, Li Shen (2026/12/01) https://doi.org/10.1016/j.frl.2026.111147
 - Cryptocurrency Risk Perceptions and Investment History: The Role of Investment Knowledge — Ficawoyi Donou-Adonsou, Leslie-Piper (2026/12/01) https://doi.org/10.1016/j.frl.2026.111192
-- Adjudicated codes hide coder disagreement: Human and LLM coding of board authority — Yohei Koyama (2026/11/01) https://doi.org/10.1016/j.frl.2026.111155
+- Trust Is Not Enough: Perceived Knowledge and Financial Literacy in Cryptocurrency Investment — Sandro Berni-Ríos, Raquel Garde Sánchez, Maria Victoria López-Pérez, Francisco José Liébana-Cabanillas (2026/12/01) https://doi.org/10.1016/j.frl.2026.111210
+- What explains persistence at price limits, the shock or the book? — Anlong Qin (2026/12/01) https://doi.org/10.1016/j.frl.2026.111166
 - Digital transformation and firm productivity: Regional finance and economic scale — Tingshuai Lu, Zhaohe Wang (2026/11/01) https://doi.org/10.1016/j.frl.2026.111169
 - Old wine in new bottles? What a widely used measure of corporate AI investment counts and what it misses — Dan Liu, Zhichong Lyu (2026/11/01) https://doi.org/10.1016/j.frl.2026.111136
 - Pendulum swings: Asymmetric adjustment of ESG ratings — Qing Xu, Sicheng Li (2026/11/01) https://doi.org/10.1016/j.frl.2026.111161
