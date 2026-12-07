@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-06 10:42 (JST)
-- 対象: 2026-11-30 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 120件 / 全67誌
+- 生成日時: 2026-12-07 10:53 (JST)
+- 対象: 2026-12-01 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 122件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -9,6 +9,7 @@
 
 - Categorical attachment: Uses and consequences of industry categorisation in capital market actors’ valuation practices — Carl Henning Christner, Anja Hjelström, Tomas Hjelström, Ebba Sjögren (2027/06/01) https://doi.org/10.1016/j.aos.2026.101678
 - ‘Do you hear the people sing?’: Employee digital self-accounting for experiences at work — Galina Goncharenko, Sami Adwan, Siwen Liu (2027/06/01) https://doi.org/10.1016/j.aos.2026.101677
+- The effects of advice attribution and the subjective sense of power on managers’ reliance on advice — Clarence Goh (2027/06/01) https://doi.org/10.1016/j.aos.2026.101679
 
 ## Journal of Accounting and Economics (ABDC A* / ABS 4*)
 
@@ -38,7 +39,6 @@
 ## Accounting Auditing and Accountability Journal (ABDC A* / ABS 3)
 
 - Accountability and the spatiotemporality of ERP systems — Yu Xiang (2026/12/03) https://doi.org/10.1108/aaaj-04-2025-7925
-- In the shadow of war: petrol prices, institutional bricolage and defensive responses via disclosures — Monika Łada, Alina Kozarkiewicz, Jim Haslam, Małgorzata Białas (2026/12/01) https://doi.org/10.1108/aaaj-12-2023-6807
 
 ## Auditing: A Journal of Practice and Theory (ABDC A* / ABS 3)
 
@@ -186,6 +186,7 @@
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
 - Fiscal incentives and corporate investment: An Euler equation approach with evidence from the CHIPS Act — Meghana Vaidya, Vaibhav Keshav (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103113
+- How judicial specialization affects the cost of equity? Evidence from China's financial courts — Xiaoyan Huo, Qiyue Sun, Lanqi Huang, Fei Guo (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103127
 - State-owned enterprises spillover under imperfect competition — Di Yan, Halit Gonenc, Abe de Jong (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103117
 - More robots, lower cost of equity — John Cotter, Thomas Conlon, Baris Ince (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103112
 - Does market disagreement stifle corporate innovation? — Dongxing Jia, Kai Wu, Ting Yang, Yue Zhang (2026/11/01) https://doi.org/10.1016/j.jcorpfin.2026.103108
@@ -240,6 +241,7 @@
 - Cryptocurrency Risk Perceptions and Investment History: The Role of Investment Knowledge — Ficawoyi Donou-Adonsou, Leslie-Piper (2026/12/01) https://doi.org/10.1016/j.frl.2026.111192
 - Trust Is Not Enough: Perceived Knowledge and Financial Literacy in Cryptocurrency Investment — Sandro Berni-Ríos, Raquel Garde Sánchez, Maria Victoria López-Pérez, Francisco José Liébana-Cabanillas (2026/12/01) https://doi.org/10.1016/j.frl.2026.111210
 - What explains persistence at price limits, the shock or the book? — Anlong Qin (2026/12/01) https://doi.org/10.1016/j.frl.2026.111166
+- Geoeconomic tensions and Italian sovereign bond spreads — John Thornton, Chrysovalantis Vasilakis (2026/12/01) https://doi.org/10.1016/j.frl.2026.111208
 - Digital transformation and firm productivity: Regional finance and economic scale — Tingshuai Lu, Zhaohe Wang (2026/11/01) https://doi.org/10.1016/j.frl.2026.111169
 - Old wine in new bottles? What a widely used measure of corporate AI investment counts and what it misses — Dan Liu, Zhichong Lyu (2026/11/01) https://doi.org/10.1016/j.frl.2026.111136
 - Pendulum swings: Asymmetric adjustment of ESG ratings — Qing Xu, Sicheng Li (2026/11/01) https://doi.org/10.1016/j.frl.2026.111161
