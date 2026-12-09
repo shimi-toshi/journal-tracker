@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-08 15:48 (JST)
-- 対象: 2026-12-02 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 103件 / 全67誌
+- 生成日時: 2026-12-09 13:48 (JST)
+- 対象: 2026-12-03 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 114件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -17,11 +17,13 @@
 
 ## Journal of Accounting Research (ABDC A* / ABS 4*)
 
+- Multidimensional Corporate Governance: The Joint Design of Board Structure and Executive Compensation — KEVIN D. CHEN, WAYNE R. GUAY, RICHARD A. LAMBERT (2026/12/08) https://doi.org/10.1111/1475-679x.70099
 - Incentive Effects of Performance Targets: Evidence from the Field — Martin Artz, Jens Böke, Martin Holzhacker, Michal Matějka (2026/12/04) https://doi.org/10.1111/1475-679x.70101
 
 ## The Accounting Review (ABDC A* / ABS 4*)
 
 - Can Enhanced Risk Information Increase Misconduct? Evidence from Mandated Enterprise Risk Assessments — Robert Hills, Paul Hribar, Trent Krupa (2026/12/01) https://doi.org/10.2308/tar-2026-0082
+- Navigating Credibility in Unregulated Assurance Markets — Conor Clune (2026/12/01) https://doi.org/10.2308/tar-2025-0692
 
 ## Review of Accounting Studies (ABDC A* / ABS 4)
 
@@ -56,6 +58,7 @@
 - Capital expenditure forecasts, commitment to investment, and supply chain shift: Evidence from the US-China trade war — Jinping Zhang (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107492
 - IFRS 9 adoption and management earnings forecasts: evidence from non-financial firms — Ela Aden, Hongtao Chen, Ningpo He, Sirui Wu (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107489
 - Does capital market scrutiny discourage banks from accommodating distressed borrowers? — Jeffrey J. Burks, Michael Iselin (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107490
+- Resource adjustments under entry equality: A quasi-natural experiment — Xuechao Li, Jie He, Ding He (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107491
 
 ## Journal of Accounting Auditing and Finance (ABDC A / ABS 3)
 
@@ -77,6 +80,7 @@
 
 - Does mandatory engagement partner rotation affect audit quality? Evidence from the post-form AP era — Henry Jarva, Jenni Jääskö, Ali Nickpour, Petri Sahlström (2027/06/01) https://doi.org/10.1016/j.adiac.2026.100919
 - The effects of social identification and expert witness credibility on jurors' auditor negligence verdicts — Paul W. Black, Duane M. Brandon, Travis P. Holt, James H. Long, Jennifer M. Mueller-Phillips (2027/06/01) https://doi.org/10.1016/j.adiac.2026.100918
+- Mixed-ownership reform and audit fees in China — Wentao Wu, Md. Borhan Uddin Bhuiyan, Ahsan Habib (2027/06/01) https://doi.org/10.1016/j.adiac.2026.100910
 
 ## International Journal of Auditing (ABDC A / ABS 2)
 
@@ -102,6 +106,7 @@
 
 ## Asia-Pacific Journal of Accounting and Economics (ABDC B / ABS 2)
 
+- Intelligent manufacturing and corporate tax avoidance: evidence from the policy of “Made in China 2025” — Yihong Gao, Xiting Wu, Jing Ma (2026/12/08) https://doi.org/10.1080/16081625.2026.2772121
 - Belt and Road Initiative and firm performance: evidence from textual analysis \* — Siying Shuai, Xu Feng, Ziwei Ren (2026/12/06) https://doi.org/10.1080/16081625.2026.2772120
 - Banking deregulation and regional inclusive financial development: evidence from China — Nana Yang, Rihong Zang (2026/12/03) https://doi.org/10.1080/16081625.2026.2772119
 - Catalyst for conflict or mitigator? Employee education and executive pay-performance sensitivity — Xiaoqiu Chen, Hao Yang (2026/12/03) https://doi.org/10.1080/16081625.2026.2772124
@@ -146,6 +151,7 @@
 
 ## Review of Financial Studies (ABDC A* / ABS 4)
 
+- Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times — Andrea Fabiani, Martha López Piñeros, José-Luis Peydró, Paul Soto (2026/12/08) https://doi.org/10.1093/rfs/hhag107
 - The Development of Domestic Bond Markets — Amanda Dos Santos (2026/12/03) https://doi.org/10.1093/rfs/hhag103
 
 ## Journal of Financial and Quantitative Analysis (ABDC A* / ABS 4)
@@ -170,6 +176,9 @@
 - Internationalization and Corporate Debt Structure: Evidence from U.S. Multinational Firms — Sadok El Ghoul, Omrane Guedhami, Xinya Yu, Xiaolan Zheng (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107881
 - Social media attention under opacity: Information acquisition and crash risk in OTC markets — Sihan Zhang (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107876
 - Stock market risk premia: The perspective of financial analysts — Pascal Büsing, Hannes Mohrschladt (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107877
+- Realized Trading Returns and Institutional Selling Around Financial Report Announcements — Chia-I Huang, Hong-Gia Huang, Wei-Che Tsai, Min-Teh Yu (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107893
+- The greenness of European green bonds — Paola Galfrascoli, Gianna Serafina Monti, Elisa Ossola (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107878
+- Does Stronger Trade Secret Protection Benefit Workers? Quasi-Experimental Evidence from China — He Gao, Zhangxin (Frank) Liu (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107896
 
 ## Financial Analysts Journal (ABDC A / ABS 3)
 
@@ -183,6 +192,7 @@
 - Patient capital and executive opportunistic share reductions: Evidence from China — Chengben Wang, Jiaqi Zhao, Guangcai Wan (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103454
 - Information ambiguity and financial market reactions to regulatory breaches: Evidence from Chinese financial institutions — Yuan Zheng, Jiaru Song, Liukai Wang, Yu Xiong (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103464
 - Short selling dispersion and stock price crash risk: Evidence from China — Ping Zhang, Li Liu, Yinghan Zhao, Biao Shi (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103462
+- When one channel opens, another shrinks: How new quality productive forces crowd out trade credit in China — Dongliang Pan, Shengmin Zhao, Yuanyuan Zou (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103463
 
 ## Finance Research Letters (ABDC A / ABS 2)
 
@@ -215,3 +225,4 @@
 - The physical crash frontier: What finite option quotes can and cannot reveal — Jirong Zhuang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111165
 - The Impact of Industrial Strategic Shareholders on Investment Efficiency in State-Owned Enterprises: Evidence from Shareholder–Firm Business Scope Similarity — Wan Mengfei, Liu Yingtong, Xie MeiLing (2026/12/01) https://doi.org/10.1016/j.frl.2026.111216
 - Does Data Trading Platform Construction Accelerate Corporate Digital Innovation? Financial Intermediation and Regional Heterogeneity — Wei He, Yiming Wei, Jialin Luo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111215
+- Who invests first in energy storage? Public benefits and private present bias — Youheng Zhang, Yanzhao Li, Guangyuan Xing, Ju-e Guo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111163
