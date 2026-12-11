@@ -1,13 +1,12 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-10 17:53 (JST)
-- 対象: 2026-12-04 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 110件 / 全67誌
+- 生成日時: 2026-12-11 19:16 (JST)
+- 対象: 2026-12-05 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 111件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
 ## Accounting, Organizations and Society (ABDC A* / ABS 4*)
 
-- Categorical attachment: Uses and consequences of industry categorisation in capital market actors’ valuation practices — Carl Henning Christner, Anja Hjelström, Tomas Hjelström, Ebba Sjögren (2027/06/01) https://doi.org/10.1016/j.aos.2026.101678
 - ‘Do you hear the people sing?’: Employee digital self-accounting for experiences at work — Galina Goncharenko, Sami Adwan, Siwen Liu (2027/06/01) https://doi.org/10.1016/j.aos.2026.101677
 - The effects of advice attribution and the subjective sense of power on managers’ reliance on advice — Clarence Goh (2027/06/01) https://doi.org/10.1016/j.aos.2026.101679
 
@@ -18,7 +17,6 @@
 
 ## The Accounting Review (ABDC A* / ABS 4*)
 
-- Can Enhanced Risk Information Increase Misconduct? Evidence from Mandated Enterprise Risk Assessments — Robert Hills, Paul Hribar, Trent Krupa (2026/12/01) https://doi.org/10.2308/tar-2026-0082
 - Navigating Credibility in Unregulated Assurance Markets — Conor Clune (2026/12/01) https://doi.org/10.2308/tar-2025-0692
 - Customer Relative Performance Evaluation — Mary Ellen Carter, Jen Choi, Karen L. Sedatole (2026/12/01) https://doi.org/10.2308/tar-2023-0733
 
@@ -27,6 +25,14 @@
 - YouTube influencers as information intermediaries — Brett Campbell, Jake Thornock, Michael Drake, Brady Twedt (2026/12/08) https://doi.org/10.1007/s11142-026-10004-1
 - Determinants and career consequences of early audit partner rotations — Brandon Gipper, Luzi Hail, Christian Leuz (2026/12/07) https://doi.org/10.1007/s11142-026-09997-6
 - Crowd-sourced investment research and corporate innovation strategy — Jeroen Koenraadt, Tim Martens, Christoph J. Sextroh (2026/12/04) https://doi.org/10.1007/s11142-026-09995-8
+
+## Accounting Auditing and Accountability Journal (ABDC A* / ABS 3)
+
+- Decentring regulation in the accounting profession: stakeholder perspectives on fragmented oversight — Conor Clune, Paul Andon, Bridgette Williamson (2026/12/11) https://doi.org/10.1108/aaaj-10-2025-8429
+
+## Auditing: A Journal of Practice and Theory (ABDC A* / ABS 3)
+
+- Audit Office Expertise for Complex Audits — Bo Gao, Michael J Imhof, Scott E. Seavey (2026/12/01) https://doi.org/10.2308/ajpt-2025-005
 
 ## British Accounting Review (ABDC A* / ABS 3)
 
@@ -37,6 +43,10 @@
 
 - Are AI agents suitable objects of management accounting research? A commentary — Stephan Kramer, Victor S. Maas, Matthias D. Mahlendorf (2026/12/01) https://doi.org/10.1016/j.mar.2026.100987
 
+## The European Accounting Review (ABDC A* / ABS 3)
+
+- Behind the Ratings: The Role of Sustainability Consultants in Mediating Reflexivity in Sustainability Accounting — Jingyi Shi, Jérémy Morales (2026/12/10) https://doi.org/10.1080/09638180.2026.2774157
+
 ## Abacus (ABDC A / ABS 3)
 
 - Inaccessible Subsidiaries and Group Auditor Conservatism — Zihao Su, Yan Sun, Donghe Yang, Xindong (Kevin) Zhu (2026/12/04) https://doi.org/10.1111/abac.70070
@@ -44,6 +54,10 @@
 ## Accounting Horizons (ABDC A / ABS 3)
 
 - Pay Transparency Laws and Employee Satisfaction: Evidence from State-Level Regulations — JongHa Kim, Jedson Pinto (2026/12/01) https://doi.org/10.2308/horizons-2025-217
+
+## Critical Perspectives on Accounting (ABDC A / ABS 3)
+
+- Accounting for contempt: resisting intellectual closure and renewing dialogical accountability — Edward N. Gamble (2027/06/01) https://doi.org/10.1016/j.cpa.2026.102901
 
 ## Journal of Accounting and Public Policy (ABDC A* / ABS 3)
 
@@ -54,12 +68,11 @@
 
 ## Journal of Accounting Literature (ABDC A / ABS 3)
 
+- Organizational risk-sharing and the demand for accounting conservatism: evidence from Indian business groups — Nemiraja Jadiyappa, Yogesh Chauhan, Chinmoy Ghosh (2026/12/14) https://doi.org/10.1108/jal-05-2026-0319
 - Terrorism, mass shootings and corporate performance outcomes: whence, whither, wherefore and how? — Douglas A. Adu, Emmanuel A. Morrison, Mudassar Hasan, Danson Kimani (2026/12/11) https://doi.org/10.1108/jal-01-2025-0035
 - Beyond shareholder litigation: the hidden crash risk from operating lawsuits in the Chinese market — Liqun Kang, Rui Yu, Shan Li, Xiaoguang Yang (2026/12/11) https://doi.org/10.1108/jal-11-2025-0589
 - Why financial statement fraud detection models fail: a systematic critical review — Li Cai, Mahmoud Almahamid (2026/12/08) https://doi.org/10.1108/jal-04-2026-0246
 - Market-oriented transformation of local government financing vehicles and shadow banking of non-financial enterprises — Zhifang Zhou, Xifan Li, Yi Li (2026/12/08) https://doi.org/10.1108/jal-07-2025-0346
-- Privilege or responsibility? Bumiputera control firms and corporate tax avoidance in Malaysia — Balasingham Balachandran, Darniya Prabu, Chwee Ming Tee, Han Zhou, Arfian Erma Zudana (2026/12/07) https://doi.org/10.1108/jal-09-2026-0680
-- Machine learning in accounting research: a systematic literature review and pathways for future research — Krittaya Sangboon, Francis Kofi Andoh-Baidoo (2026/12/04) https://doi.org/10.1108/jal-10-2025-0551
 
 ## Journal of Management Accounting Research (ABDC A* / ABS 2)
 
@@ -69,6 +82,10 @@
 
 - Voluntary Audit Committee Establishment and Audit Quality in SMEs : Evidence From China's NEEQ Market — Renzhe Zhang, Jiaxuan Chen (2026/12/09) https://doi.org/10.1111/acfi.70317
 - From Politics to Profits: The Role of Non‐State Shareholders in Audit Opinion Shopping in SOEs — Xinming Liu, Xinyan Li, Zhixin Dai, Jianing Jiang (2026/12/08) https://doi.org/10.1111/acfi.70316
+
+## Accounting in Europe (ABDC A / ABS 2)
+
+- Exploring the Nexus Between ESG Performance and Liquidity Creation: Evidence From the European Banking Sector — Raffaela Casciello, Clelia Fiondella, Marco Maffei (2026/12/10) https://doi.org/10.1080/17449480.2026.2774877
 
 ## Advances in Accounting (ABDC A / ABS 2)
 
@@ -92,9 +109,9 @@
 
 ## Asia-Pacific Journal of Accounting and Economics (ABDC B / ABS 2)
 
+- Does the Chinese government pay attention to ESG uncertainty? Evidence from Chinese A-share listed enterprises — Jiaxin Wang, Zhihan Chen, Gaotan Yu, Xin Deng, Miao Zeng (2026/12/10) https://doi.org/10.1080/16081625.2026.2772118
 - Intelligent manufacturing and corporate tax avoidance: evidence from the policy of “Made in China 2025” — Yihong Gao, Xiting Wu, Jing Ma (2026/12/08) https://doi.org/10.1080/16081625.2026.2772121
 - Belt and Road Initiative and firm performance: evidence from textual analysis \* — Siying Shuai, Xu Feng, Ziwei Ren (2026/12/06) https://doi.org/10.1080/16081625.2026.2772120
-- Banking deregulation and regional inclusive financial development: evidence from China — Nana Yang, Rihong Zang (2026/12/03) https://doi.org/10.1080/16081625.2026.2772119
 - Catalyst for conflict or mitigator? Employee education and executive pay-performance sensitivity — Xiaoqiu Chen, Hao Yang (2026/12/03) https://doi.org/10.1080/16081625.2026.2772124
 
 ## Asian Review of Accounting (ABDC B / ABS 2)
@@ -103,12 +120,9 @@
 - Supply chain transparency and audit fees: internal mechanism and Chinese experiences — Daoqin Liu, Zhibin Chen, Guanhua Huang (2026/12/08) https://doi.org/10.1108/ara-08-2026-0418
 - Beyond the boardroom: how the family and Big Four shape the relationship between supervisory board size and carbon emission disclosure — Emita W. Astami, Akhsanul Khaq, Nyoman Adhi Suryadnyana, Hendra Susanto, Rusmin Rusmin (2026/12/07) https://doi.org/10.1108/ara-12-2025-0442
 
-## International Journal of Accounting and Information Management (ABDC B / ABS 2)
-
-- Investor stewardship and firm performance: firm-level evidence on Taiwan’s stewardship principles — Wu-Po Liu, Mengyu Ma, Yun-Chia Hsu, Wan-Ci Huang (2026/12/04) https://doi.org/10.1108/ijaim-08-2025-0252
-
 ## International Journal of Disclosure and Governance (ABDC B / ABS 2)
 
+- Mandatory environmental, social and governance (ESG) disclosure and firm value in emerging markets: evidence from staggered adoption — Said Maizzou, Abdelhak Anajar, Khalid Boulahris, Mohamed Akhezam (2026/12/10) https://doi.org/10.1057/s41310-026-00444-1
 - CEO power and financial statement fraud in the context of corporate Nigeria: the role of audit quality — Idorenyin J. Okon (2026/12/07) https://doi.org/10.1057/s41310-026-00450-3
 
 ## Journal of Accounting & Organizational Change (ABDC B / ABS 2)
@@ -130,28 +144,32 @@
 
 ## Journal of Finance (ABDC A* / ABS 4*)
 
+- Carbon Offsets: Decarbonization or Transition‐Washing? — SEHOON KIM, TAO LI, YANBIN WU (2026/12/10) https://doi.org/10.1111/jofi.70108
 - Finance and Climate Resilience: Evidence from the Long 1950s U.S. Drought — RAGHURAM G. RAJAN, RODNEY RAMCHARAN (2026/12/09) https://doi.org/10.1111/jofi.70103
 - Eliciting Expectations — SAMUEL M. HARTZMARK, ABIGAIL B. SUSSMAN (2026/12/09) https://doi.org/10.1111/jofi.70109
 - Higher‐Moment Risk — NIELS JOACHIM GORMSEN, CHRISTIAN SKOV JENSEN (2026/12/04) https://doi.org/10.1111/jofi.70107
-- Making Money — GARY B. GORTON, CHASE P. ROSS, SHARON Y. ROSS (2026/12/03) https://doi.org/10.1111/jofi.70105
-- Green Capital Requirements: Prudential Regulation, Credit Allocation, and Climate Policy — MARTIN OEHMKE, MARCUS M. OPP (2026/12/03) https://doi.org/10.1111/jofi.70104
+
+## Journal of Financial Economics (ABDC A* / ABS 4*)
+
+- The mortgage credit channel of macroeconomic transmission — Daniel L. Greenwald (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104415
 
 ## Review of Financial Studies (ABDC A* / ABS 4)
 
+- U.S. Interest Rate Surprises and Currency Returns — Juan Antolin-Diaz, Gino Cenedese, Shangqi Han, Lucio Sarno (2026/12/11) https://doi.org/10.1093/rfs/hhag109
 - Financial Advice and Investor Beliefs: Experimental Evidence on Active vs. Passive Strategies — Antoinette Schoar, Yang Sun (2026/12/09) https://doi.org/10.1093/rfs/hhag104
 - Capital Controls, Corporate Debt, and Real Effects: Evidence from Boom and Crisis Times — Andrea Fabiani, Martha López Piñeros, José-Luis Peydró, Paul Soto (2026/12/08) https://doi.org/10.1093/rfs/hhag107
-- The Development of Domestic Bond Markets — Amanda Dos Santos (2026/12/03) https://doi.org/10.1093/rfs/hhag103
 
 ## Journal of Financial and Quantitative Analysis (ABDC A* / ABS 4)
 
+- Political Affiliation and Media Distrust: Evidence from Stock Market Investors – CORRIGENDUM — Mancy Luo, Alberto Manconi, Massimo Massa (2026/12/11) https://doi.org/10.1017/s0022109026103548
+- Machine Forecast Disagreement in the Cryptocurrency Market — Gang Chu, Dehua Shen, Zhaobo Zhu (2026/12/11) https://doi.org/10.1017/s0022109026103408
 - Pre-IPO Analyst Coverage: Information Production or Hype? — Chunxin Jia, Ruichang Lu, Jay R. Ritter, Zhen Xie, Donghang Zhang (2026/12/10) https://doi.org/10.1017/s0022109026103585
 - Managerial Incentives and Share Repurchase Decisions: Evidence from Global Board Reforms — Paul Brockman, Donglai Ning, Yukihiro Yasuda (2026/12/10) https://doi.org/10.1017/s0022109026103627
+- Voting Rationales — Roni Michaely, Silvina Rubio, Irene Yi (2026/12/10) https://doi.org/10.1017/s0022109026103573
+- NGO Activism: Exposure vs. Influence — Michele Fioretti, Victor Saint-Jean, Simon C. Smith (2026/12/10) https://doi.org/10.1017/s002210902610355x
+- Production-Based Option Pricing — Andrea Gamba, Alessio Saretto (2026/12/10) https://doi.org/10.1017/s0022109026103561
 - Measuring Local Climate Change Attention: Does It Affect Households and Firms? — Leonard Kostovetsky, Lin Peng, Christopher Rauh, Muhammed Yönaç (2026/12/09) https://doi.org/10.1017/s0022109026103433
 - Corporate Bond Momentum Revisited — Lifang Li (2026/12/04) https://doi.org/10.1017/s0022109026103597
-
-## Review of Finance (ABDC A* / ABS 3)
-
-- A Model of Monetary Singleness — Benjamin Hemingway (2026/12/03) https://doi.org/10.1093/rof/rfag057
 
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
@@ -160,9 +178,6 @@
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
 
-- Persistent and transitory components of monetary policy uncertainty: Implications for bond return prediction — Deshui Yu, Ximing Yin (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107874
-- Heterogeneous beliefs about rare disaster probability: Implications for the equity term structure — Hamilton Galindo Gil (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107875
-- Customer order-flow persistence in corporate bonds — Bond-level trading and issuer-level return predictability — George Chalamandaris, Katerina Katsarou, Andrianos Tsekrekos (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107879
 - Internationalization and Corporate Debt Structure: Evidence from U.S. Multinational Firms — Sadok El Ghoul, Omrane Guedhami, Xinya Yu, Xiaolan Zheng (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107881
 - Social media attention under opacity: Information acquisition and crash risk in OTC markets — Sihan Zhang (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107876
 - Stock market risk premia: The perspective of financial analysts — Pascal Büsing, Hannes Mohrschladt (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107877
@@ -171,6 +186,7 @@
 - Does Stronger Trade Secret Protection Benefit Workers? Quasi-Experimental Evidence from China — He Gao, Zhangxin (Frank) Liu (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107896
 - Owner gender and the owner–employee pay gap — Manthos D. Delis, Iftekhar Hasan, Maria Iosifidi, Panagiotis N. Politsidis, Anthony Saunders (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107897
 - When Does Local Disaster Exposure Affect Bank Credit? Evidence from a Disaster-Prone Economy — Graha Yudha (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107890
+- Non-fundamental expectations and asset growth factor timing — Yue Ji, Dan Luo (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107882
 
 ## Financial Analysts Journal (ABDC A / ABS 3)
 
@@ -178,7 +194,6 @@
 
 ## Pacific Basin Finance Journal (ABDC A / ABS 2)
 
-- Lost in the hype: how does AI washing affect stock price informativeness? — Youliang Yan, Lin Hu, Zhibo Zhou (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103452
 - Patient capital and executive opportunistic share reductions: Evidence from China — Chengben Wang, Jiaqi Zhao, Guangcai Wan (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103454
 - Information ambiguity and financial market reactions to regulatory breaches: Evidence from Chinese financial institutions — Yuan Zheng, Jiaru Song, Liukai Wang, Yu Xiong (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103464
 - Short selling dispersion and stock price crash risk: Evidence from China — Ping Zhang, Li Liu, Yinghan Zhao, Biao Shi (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103462
@@ -186,14 +201,7 @@
 
 ## Finance Research Letters (ABDC A / ABS 2)
 
-- Entrepreneurs’ digital personal branding and trade credit supply: evidence from China — Fenghua Yuan, Danying Bao, Jialun Zhang, Zhixiong Huang (2027/01/01) https://doi.org/10.1016/j.frl.2026.111174
-- Stated people orientation and employee photographs in integrated reports — Yoshitaka Tanaka, Shunsuke Managi (2027/01/01) https://doi.org/10.1016/j.frl.2026.111172
-- Multimodal models misread brokerage charts — Jianchi Lv, Yanbei Liu, Lianhao Sun, Zhitao Xiao (2026/12/01) https://doi.org/10.1016/j.frl.2026.111146
-- Beyond the Single-Factor ASRF Model: Does a Climate Factor Add Risk or Diversification? — Barbara Dömötör, Ferenc Illés (2026/12/01) https://doi.org/10.1016/j.frl.2026.111183
-- Corrigendum to ‘When does crypto join global risk?’ \[Finance Research Letters 112 (2026) 110764\] — Alexei E. Boulatov, Mikhail K. Frolov (2026/12/01) https://doi.org/10.1016/j.frl.2026.111138
-- The Puzzle of Mutual Fund Momentum without Stock Momentum: Role of Factor Momentum — Senyang Zhao, Kefei Han, Meixu Ren (2026/12/01) https://doi.org/10.1016/j.frl.2026.111180
-- Biodiversity risk exposure and corporate intangible value: U.S. evidence — Anh Tuan Le, Cuong Nguyen, Khanh Hoang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111178
-- Climate Transition Risk Perception and Corporate Cost Uniqueness: Evidence from Two-Stage LLM-Based Measurement — Ning Han, Ziyang Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111176
+- Systemic cojumps and apparent leadership in cryptoasset markets — Poomipat Tanti-alongkan (2027/01/01) https://doi.org/10.1016/j.frl.2026.111194
 - Lender fragility and borrower relationship exits in semi-liquid private credit — Vu Thi Ha, Dinh Trung Nguyen, Nguyen Hanh Luu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111184
 - Does digital finance fuel AI washing? Evidence from the AI talk–walk gap — Ping Deng, Hao Lu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111195
 - Does ESG Really Matter? Rethinking Firm Valuation through Econometrics and Machine Learning — Matúš Panko, Leoš Šafár, Katarína Drábová, Stella Suljić Nikolaj (2026/12/01) https://doi.org/10.1016/j.frl.2026.111202
@@ -213,3 +221,8 @@
 - Technology, Talent, and Financial Efficiency: Mechanisms and Outcomes — Yuelong Liu, Lili Deng, Jie Zhou (2026/12/01) https://doi.org/10.1016/j.frl.2026.111221
 - Reassessing inference on ESG portfolio frontiers: Dependence and statistical significance — Fabio Demaria (2026/12/01) https://doi.org/10.1016/j.frl.2026.111179
 - The hidden tier of short selling: How much do public registers miss? — Konstantinos Tolikas (2026/12/01) https://doi.org/10.1016/j.frl.2026.111182
+- How does FinTech Influence Real Economy Digital Transformation? —A Perspective Based on Data Assets — Lingxiao Li, Sensen Jin, Cunxiao Ma, Yue Yin (2026/12/01) https://doi.org/10.1016/j.frl.2026.111229
+- Can agricultural finance convert regional innovation into revenue productivity? — Yukun Zhao, Haibin Tang, Huan Duan, Lai Jiang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111226
+- Analysis of Risk Contagion in the Intellectual Property Pledge Security Relationship Network — Danyang Li, Xinlai Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111228
+- Right model, wrong risk — Chaoyang Lin (2026/12/01) https://doi.org/10.1016/j.frl.2026.111193
+- How foreign capital entry drives technological diversification: Evidence from China’s new energy vehicle firms — Li Cao, Huanbo Zhang, Haiyang He (2026/12/01) https://doi.org/10.1016/j.frl.2026.111227

@@ -1,9 +1,9 @@
 {
-  "started_at": "2026-12-10T17:50:30.880522",
-  "duration_sec": 178.252,
+  "started_at": "2026-12-11T19:14:42.759232",
+  "duration_sec": 121.012,
   "journals_total": 67,
-  "fetched_count": 114,
-  "excluded_non_research_count": 7,
+  "fetched_count": 119,
+  "excluded_non_research_count": 8,
   "inserted_count": 23,
   "failed_journals": [],
   "failed_journals_count": 0,
