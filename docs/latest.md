@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-12 19:33 (JST)
-- 対象: 2026-12-06 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 104件 / 全67誌
+- 生成日時: 2026-12-13 17:36 (JST)
+- 対象: 2026-12-07 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 102件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -16,7 +16,6 @@
 ## Journal of Accounting Research (ABDC A* / ABS 4*)
 
 - Multidimensional Corporate Governance: The Joint Design of Board Structure and Executive Compensation — KEVIN D. CHEN, WAYNE R. GUAY, RICHARD A. LAMBERT (2026/12/08) https://doi.org/10.1111/1475-679x.70099
-- Incentive Effects of Performance Targets: Evidence from the Field — Martin Artz, Jens Böke, Martin Holzhacker, Michal Matějka (2026/12/04) https://doi.org/10.1111/1475-679x.70101
 
 ## The Accounting Review (ABDC A* / ABS 4*)
 
@@ -43,7 +42,6 @@
 
 ## British Accounting Review (ABDC A* / ABS 3)
 
-- Crowding out or crowding in? The relationship between upward and downward accountability in non-profit organizations — Yoshitaka Shirinashihama, Keita Inoue, Masafumi Fujino (2026/12/01) https://doi.org/10.1016/j.bar.2026.102008
 - Natural disasters and management earnings forecasts: Evidence from the Great East Japan Earthquake — Norio Kitagawa, Naser Makarem, Yuqi Wang (2026/12/01) https://doi.org/10.1016/j.bar.2026.102009
 
 ## Management Accounting Research (ABDC A* / ABS 3)
@@ -92,7 +90,6 @@
 
 ## Advances in Accounting (ABDC A / ABS 2)
 
-- Does mandatory engagement partner rotation affect audit quality? Evidence from the post-form AP era — Henry Jarva, Jenni Jääskö, Ali Nickpour, Petri Sahlström (2027/06/01) https://doi.org/10.1016/j.adiac.2026.100919
 - The effects of social identification and expert witness credibility on jurors' auditor negligence verdicts — Paul W. Black, Duane M. Brandon, Travis P. Holt, James H. Long, Jennifer M. Mueller-Phillips (2027/06/01) https://doi.org/10.1016/j.adiac.2026.100918
 - Mixed-ownership reform and audit fees in China — Wentao Wu, Md. Borhan Uddin Bhuiyan, Ahsan Habib (2027/06/01) https://doi.org/10.1016/j.adiac.2026.100910
 
@@ -176,8 +173,8 @@
 
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
-- Fiscal incentives and corporate investment: An Euler equation approach with evidence from the CHIPS Act — Meghana Vaidya, Vaibhav Keshav (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103113
 - How judicial specialization affects the cost of equity? Evidence from China's financial courts — Xiaoyan Huo, Qiyue Sun, Lanqi Huang, Fei Guo (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103127
+- The redistribution of bank risk in an aging economy — Shuangjian Li, Guoqiang Tian, Yangyang Zhang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103128
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
 
@@ -191,7 +188,6 @@
 
 ## Pacific Basin Finance Journal (ABDC A / ABS 2)
 
-- Patient capital and executive opportunistic share reductions: Evidence from China — Chengben Wang, Jiaqi Zhao, Guangcai Wan (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103454
 - Information ambiguity and financial market reactions to regulatory breaches: Evidence from Chinese financial institutions — Yuan Zheng, Jiaru Song, Liukai Wang, Yu Xiong (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103464
 - Short selling dispersion and stock price crash risk: Evidence from China — Ping Zhang, Li Liu, Yinghan Zhao, Biao Shi (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103462
 - When one channel opens, another shrinks: How new quality productive forces crowd out trade credit in China — Dongliang Pan, Shengmin Zhao, Yuanyuan Zou (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103463
@@ -199,8 +195,7 @@
 ## Finance Research Letters (ABDC A / ABS 2)
 
 - Systemic cojumps and apparent leadership in cryptoasset markets — Poomipat Tanti-alongkan (2027/01/01) https://doi.org/10.1016/j.frl.2026.111194
-- Trust Is Not Enough: Perceived Knowledge and Financial Literacy in Cryptocurrency Investment — Sandro Berni-Ríos, Raquel Garde Sánchez, Maria Victoria López-Pérez, Francisco José Liébana-Cabanillas (2026/12/01) https://doi.org/10.1016/j.frl.2026.111210
-- What explains persistence at price limits, the shock or the book? — Anlong Qin (2026/12/01) https://doi.org/10.1016/j.frl.2026.111166
+- Calendar anomalies: Gone or merely undetectable? — Insu Choi (2027/01/01) https://doi.org/10.1016/j.frl.2026.111209
 - Geoeconomic tensions and Italian sovereign bond spreads — John Thornton, Chrysovalantis Vasilakis (2026/12/01) https://doi.org/10.1016/j.frl.2026.111208
 - When Do Markets React to Sustainability-Linked Bonds? Evidence from Second-Party Opinion Publication Dates — Seonmin Bae, Byoung Ki Seo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111218
 - Coal, not oil: How geopolitical risk reaches China’s housing market — Senhao Zhang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111159
@@ -219,3 +214,6 @@
 - How foreign capital entry drives technological diversification: Evidence from China’s new energy vehicle firms — Li Cao, Huanbo Zhang, Haiyang He (2026/12/01) https://doi.org/10.1016/j.frl.2026.111227
 - Retraction notice to "The performance and stability of financial institutions after digital transformation: the importance of regional policies" \[Finance Research Letters 66 (2024) 105671\] — Xiaowen Wu, Guangbin Cheng (2026/12/01) https://doi.org/10.1016/j.frl.2026.111205
 - End-to-End Portfolio Optimization under Drawdown Constraints via Decision-Focused Learning — Taekyoung Lee, Jang Ho Kim (2026/12/01) https://doi.org/10.1016/j.frl.2026.111224
+- Intergenerational Succession in Family Firms and Corporate Digital Risk Exposure — Haohan Luo, Li Zhou, Jiaming Liang, Xuemeng Liu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111238
+- M&A Performance Commitments and Corporate Digital Transformation: Textual Evidence from China's Institutional Setting — Yicheng Lin, XiaoLi Che (2026/12/01) https://doi.org/10.1016/j.frl.2026.111236
+- Are Bitcoin returns connected to the performance of traditional asset classes? — Volker Brühl (2026/12/01) https://doi.org/10.1016/j.frl.2026.111230
