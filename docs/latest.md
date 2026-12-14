@@ -1,13 +1,9 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-13 17:36 (JST)
-- 対象: 2026-12-07 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 102件 / 全67誌
+- 生成日時: 2026-12-14 18:03 (JST)
+- 対象: 2026-12-08 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 101件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
-
-## Accounting, Organizations and Society (ABDC A* / ABS 4*)
-
-- The effects of advice attribution and the subjective sense of power on managers’ reliance on advice — Clarence Goh (2027/06/01) https://doi.org/10.1016/j.aos.2026.101679
 
 ## Journal of Accounting and Economics (ABDC A* / ABS 4*)
 
@@ -173,7 +169,6 @@
 
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
-- How judicial specialization affects the cost of equity? Evidence from China's financial courts — Xiaoyan Huo, Qiyue Sun, Lanqi Huang, Fei Guo (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103127
 - The redistribution of bank risk in an aging economy — Shuangjian Li, Guoqiang Tian, Yangyang Zhang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103128
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
@@ -185,6 +180,7 @@
 - Owner gender and the owner–employee pay gap — Manthos D. Delis, Iftekhar Hasan, Maria Iosifidi, Panagiotis N. Politsidis, Anthony Saunders (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107897
 - When Does Local Disaster Exposure Affect Bank Credit? Evidence from a Disaster-Prone Economy — Graha Yudha (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107890
 - Non-fundamental expectations and asset growth factor timing — Yue Ji, Dan Luo (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107882
+- Bitcoin as digital gold? Examining financial flights through mutually exciting jumps — Baptiste Perez Riaza, Jean-Yves Gnabo (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107892
 
 ## Pacific Basin Finance Journal (ABDC A / ABS 2)
 
@@ -196,7 +192,6 @@
 
 - Systemic cojumps and apparent leadership in cryptoasset markets — Poomipat Tanti-alongkan (2027/01/01) https://doi.org/10.1016/j.frl.2026.111194
 - Calendar anomalies: Gone or merely undetectable? — Insu Choi (2027/01/01) https://doi.org/10.1016/j.frl.2026.111209
-- Geoeconomic tensions and Italian sovereign bond spreads — John Thornton, Chrysovalantis Vasilakis (2026/12/01) https://doi.org/10.1016/j.frl.2026.111208
 - When Do Markets React to Sustainability-Linked Bonds? Evidence from Second-Party Opinion Publication Dates — Seonmin Bae, Byoung Ki Seo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111218
 - Coal, not oil: How geopolitical risk reaches China’s housing market — Senhao Zhang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111159
 - Biodiversity Risk, ESG Performance and Corporate Supply Chain Concentration: Evidence from China — Qingsong Ruan, Yanqi Guo, Nan Deng (2026/12/01) https://doi.org/10.1016/j.frl.2026.111214
@@ -217,3 +212,4 @@
 - Intergenerational Succession in Family Firms and Corporate Digital Risk Exposure — Haohan Luo, Li Zhou, Jiaming Liang, Xuemeng Liu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111238
 - M&A Performance Commitments and Corporate Digital Transformation: Textual Evidence from China's Institutional Setting — Yicheng Lin, XiaoLi Che (2026/12/01) https://doi.org/10.1016/j.frl.2026.111236
 - Are Bitcoin returns connected to the performance of traditional asset classes? — Volker Brühl (2026/12/01) https://doi.org/10.1016/j.frl.2026.111230
+- Urban sprawl, social structure and biodiversity loss: Evidence from China — Yiguo Hu, Kun Guo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111239
