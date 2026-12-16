@@ -1,18 +1,20 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-16 00:03 (JST)
-- 対象: 2026-12-10 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 97件 / 全67誌
+- 生成日時: 2026-12-16 18:15 (JST)
+- 対象: 2026-12-10 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 110件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
 ## Journal of Accounting and Economics (ABDC A* / ABS 4*)
 
 - Corporate Engagement with the Media — Rachel W. Flam, Emily Shafron, Nathan Y. Sharp, Brady J. Twedt (2026/12/01) https://doi.org/10.1016/j.jacceco.2026.101973
+- Banks’ versus regulators’ disclosure choices in the presence of adverse selection and runs — Carlos Corona, Lucas Mahieux (2026/12/01) https://doi.org/10.1016/j.jacceco.2026.101972
 
 ## The Accounting Review (ABDC A* / ABS 4*)
 
 - Customer Relative Performance Evaluation — Mary Ellen Carter, Jen Choi, Karen L. Sedatole (2026/12/01) https://doi.org/10.2308/tar-2023-0733
 - Do Investors Value Audit Partner Reputations in the U.S.? Evidence from Announcements of Accounting Restatements — Daniel Aobdia, Vincent Castellani, Paul Richardson (2026/12/01) https://doi.org/10.2308/tar-2024-0033
+- The Accounting Talent Pipeline Decline and Audit Firm Recruiting Patterns — Jaehan Ahn, Rani Hoitash, Udi Hoitash, Eric Krause (2026/12/01) https://doi.org/10.2308/tar-2024-0650
 
 ## Contemporary Accounting Research (ABDC A* / ABS 4)
 
@@ -30,6 +32,10 @@
 ## British Accounting Review (ABDC A* / ABS 3)
 
 - Natural disasters and management earnings forecasts: Evidence from the Great East Japan Earthquake — Norio Kitagawa, Naser Makarem, Yuqi Wang (2026/12/01) https://doi.org/10.1016/j.bar.2026.102009
+
+## Journal of Business Finance & Accounting (ABDC A* / ABS 3)
+
+- Constituency Statutes and Voluntary Disclosure: Evidence From Major Customer Identities — Jackie Zeyang Ju, Jennifer Wu Tucker, Hong Xie (2026/12/15) https://doi.org/10.1111/jbfa.70103
 
 ## Management Accounting Research (ABDC A* / ABS 3)
 
@@ -62,6 +68,10 @@
 - Organizational risk-sharing and the demand for accounting conservatism: evidence from Indian business groups — Nemiraja Jadiyappa, Yogesh Chauhan, Chinmoy Ghosh (2026/12/14) https://doi.org/10.1108/jal-05-2026-0319
 - Terrorism, mass shootings and corporate performance outcomes: whence, whither, wherefore and how? — Douglas A. Adu, Emmanuel A. Morrison, Mudassar Hasan, Danson Kimani (2026/12/11) https://doi.org/10.1108/jal-01-2025-0035
 - Beyond shareholder litigation: the hidden crash risk from operating lawsuits in the Chinese market — Liqun Kang, Rui Yu, Shan Li, Xiaoguang Yang (2026/12/11) https://doi.org/10.1108/jal-11-2025-0589
+
+## Journal of International Accounting, Auditing and Taxation (ABDC B / ABS 3)
+
+- Mandatory ESG disclosure and tax avoidance: is there a spotlight effect? — Zahra Souguir, Ali Uyar, Naima Lassoued, Abdullah S. Karaman (2027/06/01) https://doi.org/10.1016/j.intaccaudtax.2026.100804
 
 ## Journal of Management Accounting Research (ABDC A* / ABS 2)
 
@@ -102,9 +112,17 @@
 
 - Does the Chinese government pay attention to ESG uncertainty? Evidence from Chinese A-share listed enterprises — Jiaxin Wang, Zhihan Chen, Gaotan Yu, Xin Deng, Miao Zeng (2026/12/10) https://doi.org/10.1080/16081625.2026.2772118
 
+## China Journal of Accounting Research (ABDC B / ABS 2)
+
+- Audit Delays After the Regulatory Relaxation of Reporting Deadlines: Evidence From Hong Kong — Rubin Hao, Jing Xue, Ling Na Belinda Yau (2026/12/01) https://doi.org/10.1016/j.cjar.2026.100524
+
 ## Current Issues in Auditing (ABDC B / ABS 2)
 
 - Private Equity in Public Accounting: State-Level Regulatory and Public Protection Challenges — Elizabeth D. Almer, Lawrence S. Burke, Denise Dickins, Julia L. Higgs (2026/12/01) https://doi.org/10.2308/ciia-2026-021
+
+## International Journal of Accounting and Information Management (ABDC B / ABS 2)
+
+- XBRL adoption and CSR disclosure in emerging African countries: the moderating role of mimetic isomorphism — Idorenyin John Okon, Ovbe Simon Akpadaka, Olayinka Erin (2026/12/16) https://doi.org/10.1108/ijaim-05-2026-0196
 
 ## International Journal of Disclosure and Governance (ABDC B / ABS 2)
 
@@ -133,6 +151,7 @@
 ## Journal of Financial Economics (ABDC A* / ABS 4*)
 
 - The mortgage credit channel of macroeconomic transmission — Daniel L. Greenwald (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104415
+- Monetary policy transmission through cross-selling banks — Christoph Basten, Ragnar Juelsrud (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104418
 
 ## Review of Financial Studies (ABDC A* / ABS 4)
 
@@ -158,6 +177,7 @@
 
 - The redistribution of bank risk in an aging economy — Shuangjian Li, Guoqiang Tian, Yangyang Zhang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103128
 - Corporate social responsibility and firm survival — Thomas J. Chemmanur, Dimitrios Gounopoulos, Panagiotis Koutroumpis, Yu Zhang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103129
+- Credit without collateral: Firm size and debt structure — Beatriz González, Andrea Sy (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103118
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
 
@@ -171,6 +191,10 @@
 
 - All talk, no action? Digital decoupling and asset mispricing — Ziyuan Sun, Wenzhe Wu, Yan Zhang, Yehua Huang, Han Sun, Junyi Zhu (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103470
 - Majority-of-the-minority shareholder votes and corporate risk-taking — Wenqian Tan, Xuezhi Zhang, Xuan Zhang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103467
+
+## Journal of the Japanese and International Economies (ABDC A / ABS 2)
+
+- Why do managers voluntarily disclose target dividend payout ratio? Evidence from Japan — Yusuke Takasu (2026/12/01) https://doi.org/10.1016/j.jjie.2026.101462
 
 ## Finance Research Letters (ABDC A / ABS 2)
 
@@ -203,3 +227,7 @@
 - Digital transformation, knowledge spillover, and supply chain efficiency — Yilang Chen, Bingbing Cui (2026/12/01) https://doi.org/10.1016/j.frl.2026.111244
 - Cryptocurrency Regulatory Policies, Market Stability, and Investor Protection — Rukun Chen (2026/12/01) https://doi.org/10.1016/j.frl.2026.111242
 - The Geopolitics of Financial Data: How Data Sovereignty Is Reshaping Cross-Border Banking and Fintech Expansion — Yi Liu, Yang Liu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111243
+- Retraction notice to "Tax and financial credit risks—Empirical evidence from Chinese investment enterprises" \[Finance Research Letters 61 (2024) 104917\] — Ruihua Zhu, Fang Chen (2026/12/01) https://doi.org/10.1016/j.frl.2026.111181
+- Systemic risk contagion and influencing factors of China’s industries from a frequency domain perspective — Kunliang Jiang, Yin Wang, Jiashan Song (2026/12/01) https://doi.org/10.1016/j.frl.2026.111217
+- Imbalance of digital dividends: research on the impact of digital inclusive finance on household consumption structure differentiation — Yongxu Kong, Yicheng Guo, Leqiong Gu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111250
+- Supply chain shareholding and corporate innovation in China — Yan Han, Xiaoqiao Li, Guijun Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111246
