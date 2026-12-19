@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-19 08:43 (JST)
-- 対象: 2026-12-13 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 95件 / 全67誌
+- 生成日時: 2026-12-20 08:01 (JST)
+- 対象: 2026-12-14 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 95件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -35,6 +35,7 @@
 
 - Cost Uniqueness and Working Capital Efficiency — Nishant Agarwal, Swetha Agarwal (2026/12/01) https://doi.org/10.1016/j.bar.2026.102014
 - Executive Political Ideology and Corporate Communications: Evidence from the COVID-19 Pandemic — Yixing (Ivee) Che, Changling Chen, Victor Xiaoqi Wang (2026/12/01) https://doi.org/10.1016/j.bar.2026.102011
+- Finding a Middle Ground: The Effect of Comply-or-Explain Regulation on Managers’ ESG Risk Disclosures — Abdifatah Ahmed Haji, Paul James Coram, Indrit Troshani (2026/12/01) https://doi.org/10.1016/j.bar.2026.102013
 
 ## Journal of Business Finance & Accounting (ABDC A* / ABS 3)
 
@@ -46,6 +47,7 @@
 
 ## The European Accounting Review (ABDC A* / ABS 3)
 
+- The effect of the National Association of Insurance Commissioners’ Model Audit Rule on the loss reserve quality of private insurers\* — Jiang Cheng, Jinfeng Gao, Tzuting Lin, Jeffrey Ng (2026/12/19) https://doi.org/10.1080/09638180.2026.2779113
 - Trustworthiness is only skin deep: another visit to trustworthy-looking analysts — Jeong-Bon Kim, Wei Qiang, Lin Qiu, Byron Y. Song, Ray R. Wang (2026/12/14) https://doi.org/10.1080/09638180.2026.2770530
 
 ## Abacus (ABDC A / ABS 3)
@@ -86,6 +88,7 @@
 
 ## Accounting and Finance (ABDC A / ABS 2)
 
+- Seeing Is Believing? Evidence From the Relationship Between Underwriter Reputation and IPO Pricing — Rui Jing, Can Li, Hongquan Zhu (2026/12/18) https://doi.org/10.1111/acfi.70322
 - Is There a ‘Luck of the Irish’ Sentiment Effect? — Min Bai, Yafeng Qin, Emma Spence, Zhanqin Guo (2026/12/14) https://doi.org/10.1111/acfi.70313
 
 ## Journal of Contemporary Accounting and Economics (ABDC A / ABS 2)
@@ -156,10 +159,10 @@
 
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
-- The redistribution of bank risk in an aging economy — Shuangjian Li, Guoqiang Tian, Yangyang Zhang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103128
 - Corporate social responsibility and firm survival — Thomas J. Chemmanur, Dimitrios Gounopoulos, Panagiotis Koutroumpis, Yu Zhang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103129
 - Credit without collateral: Firm size and debt structure — Beatriz González, Andrea Sy (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103118
 - The hidden costs of tax incentives: compliance frictions and imperfect take-up among small firms — Zhiqi Zhao, Xinyue Li, Xiaoyong Dai (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103130
+- Gender tenure gap and equity prices — Jaewan Bae, Jeewon Jang, Jangkoo Kang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103131
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
 
@@ -172,6 +175,7 @@
 - All talk, no action? Digital decoupling and asset mispricing — Ziyuan Sun, Wenzhe Wu, Yan Zhang, Yehua Huang, Han Sun, Junyi Zhu (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103470
 - Majority-of-the-minority shareholder votes and corporate risk-taking — Wenqian Tan, Xuezhi Zhang, Xuan Zhang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103467
 - Cybersecurity risk and the short-term debt for long-term investment: Evidence from China — Yefeng Zhang, Ka Wai Choi, Xingye Li, Jing Zeng (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103471
+- Inclusive finance and household life satisfaction in China: Evidence from the China Household Finance Survey and news-based big data — Bo Zhang, Xiangrong Wang, Lanbiao Liu, Yedong Wang, Xuyang Zhang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103472
 
 ## Journal of the Japanese and International Economies (ABDC A / ABS 2)
 
@@ -179,11 +183,7 @@
 
 ## Finance Research Letters (ABDC A / ABS 2)
 
-- Calendar anomalies: Gone or merely undetectable? — Insu Choi (2027/01/01) https://doi.org/10.1016/j.frl.2026.111209
 - The expected worst of 56: A sampling rule for expected shortfall — Kemal Guler (2027/01/01) https://doi.org/10.1016/j.frl.2026.111225
-- Intergenerational Succession in Family Firms and Corporate Digital Risk Exposure — Haohan Luo, Li Zhou, Jiaming Liang, Xuemeng Liu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111238
-- M&A Performance Commitments and Corporate Digital Transformation: Textual Evidence from China's Institutional Setting — Yicheng Lin, XiaoLi Che (2026/12/01) https://doi.org/10.1016/j.frl.2026.111236
-- Are Bitcoin returns connected to the performance of traditional asset classes? — Volker Brühl (2026/12/01) https://doi.org/10.1016/j.frl.2026.111230
 - Urban sprawl, social structure and biodiversity loss: Evidence from China — Yiguo Hu, Kun Guo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111239
 - Retraction notice to "Executive network centrality and corporate merger and acquisition efficiency: A governance effect or collusion effect?" \[Finance Research Letters 63 (2024) 105356\] — Ceng Hou, Beiwei Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111204
 - Retraction notice to "Green finance, climate change, and green innovation: evidence from China" \[Finance Research Letters 63 (2024) 105283\] — Fuyong Chen, Xiao Zeng, Xiang Guo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111203
