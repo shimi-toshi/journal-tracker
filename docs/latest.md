@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-20 08:01 (JST)
-- 対象: 2026-12-14 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 95件 / 全67誌
+- 生成日時: 2026-12-21 08:35 (JST)
+- 対象: 2026-12-15 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 94件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -36,6 +36,7 @@
 - Cost Uniqueness and Working Capital Efficiency — Nishant Agarwal, Swetha Agarwal (2026/12/01) https://doi.org/10.1016/j.bar.2026.102014
 - Executive Political Ideology and Corporate Communications: Evidence from the COVID-19 Pandemic — Yixing (Ivee) Che, Changling Chen, Victor Xiaoqi Wang (2026/12/01) https://doi.org/10.1016/j.bar.2026.102011
 - Finding a Middle Ground: The Effect of Comply-or-Explain Regulation on Managers’ ESG Risk Disclosures — Abdifatah Ahmed Haji, Paul James Coram, Indrit Troshani (2026/12/01) https://doi.org/10.1016/j.bar.2026.102013
+- The economic effect of IFRS 9 on loan pricing: Evidence from loan-level data — Antonio Arfè, Marco Maria Mattei, Matteo Merlo, Petya Platikanova (2026/12/01) https://doi.org/10.1016/j.bar.2026.102010
 
 ## Journal of Business Finance & Accounting (ABDC A* / ABS 3)
 
@@ -166,7 +167,6 @@
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
 
-- Bitcoin as digital gold? Examining financial flights through mutually exciting jumps — Baptiste Perez Riaza, Jean-Yves Gnabo (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107892
 - Credit risk in foreign and local currency: Priority rules and correlations — Turalay Kenc, Yerkin Kitapbayev, Emrah Ismail Cevik (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107873
 - Risk aversion and asset market participation: Evidence from micro-level register data — Stig Vinther Møller, Erik Christian Montes Schütte, Tobias Skipper Soussi (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107891
 
@@ -184,7 +184,6 @@
 ## Finance Research Letters (ABDC A / ABS 2)
 
 - The expected worst of 56: A sampling rule for expected shortfall — Kemal Guler (2027/01/01) https://doi.org/10.1016/j.frl.2026.111225
-- Urban sprawl, social structure and biodiversity loss: Evidence from China — Yiguo Hu, Kun Guo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111239
 - Retraction notice to "Executive network centrality and corporate merger and acquisition efficiency: A governance effect or collusion effect?" \[Finance Research Letters 63 (2024) 105356\] — Ceng Hou, Beiwei Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111204
 - Retraction notice to "Green finance, climate change, and green innovation: evidence from China" \[Finance Research Letters 63 (2024) 105283\] — Fuyong Chen, Xiao Zeng, Xiang Guo (2026/12/01) https://doi.org/10.1016/j.frl.2026.111203
 - Retraction notice to "Managerial decision, anchoring effects and acquisition premiums" \[Finance Research Letters 58 (2023) 104480\] — Yi Sun, Shuaiqi Xu, Yin Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111207
