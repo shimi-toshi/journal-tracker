@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-21 08:35 (JST)
-- 対象: 2026-12-15 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 94件 / 全67誌
+- 生成日時: 2026-12-22 11:14 (JST)
+- 対象: 2026-12-16 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 107件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -71,6 +71,7 @@
 
 - ‘Not that easy to forget’: Organizational adaptation and the role of accountants in non-financial reporting — Cătălin N. Albu, Nadia Albu, Oana Apostol, Gabriel Jinga, Charles H. Cho (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107493
 - Selective responsiveness in private standard-setting: Evidence from the FASB crypto asset standard — Stefania Mierlita, Adriana Tiron-Tudor, Francesca Manes Rossi (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107503
+- The spill-over effects of listed companies' mandatory auditor rotation rule on group subsidiaries — Elena Cantù, Maria Elena Olante, Angela Pettinicchio, Alessandra Scimeca (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107502
 
 ## Journal of Accounting Auditing and Finance (ABDC A / ABS 3)
 
@@ -86,6 +87,7 @@
 - Cost behavior under cash and accrual accounting: a study on cost asymmetry at the local government level — Vasilios-Christos Naoum, Sotirios Karatzimas, Paschalis Seretis (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100803
 - Exploring the disclosure of sustainability criteria in executive remuneration design: International evidence — Andrea Melis, Mariem Khalfaoui, Luigi Rombi (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100807
 - An organizing framework for causes of auditing deficiencies around the globe — Christine J. Nolder, Daniel Sunderland (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100806
+- Does managerial ability affect debt providers' assessment of R&D spending? — Khadija S. Almaghrabi (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100805
 
 ## Accounting and Finance (ABDC A / ABS 2)
 
@@ -99,11 +101,13 @@
 
 ## Journal of Management Control (ABDC A / ABS 2)
 
+- Investigating sustainability to advance management control theory — Josep Bisbe, Binh Bui, Sophie Hoozée (2026/12/21) https://doi.org/10.1007/s00187-026-00439-7
 - Correction: Exploring motivations, challenges and strategic actions in setting Science-based Targets (SBTs) by New Zealand firms — Hang Pham, Binh Bui, Markus Milne, Michaela Balzarova (2026/12/14) https://doi.org/10.1007/s00187-026-00438-8
 
 ## Managerial Auditing Journal (ABDC A / ABS 2)
 
 - Climate risk and auditor-client mismatch: evidence from investor pressure and proactive audit upgrading — YongYuan Chen, Kung-Cheng Ho (2026/12/21) https://doi.org/10.1108/maj-02-2026-5275
+- The impact of non-accounting-related lawsuits against audit–clients on audit quality — Stavriana Hadjigavriel, James C. Hansen (2026/12/21) https://doi.org/10.1108/maj-04-2026-5383
 - Punish one to warn a hundred: the externalities of government accounting supervision — Miaomiao Yue, Weixing Cai, Yuqi Pu, Xi Bai (2026/12/18) https://doi.org/10.1108/maj-01-2026-5187
 - Discussion of “how auditor risk education shapes corporate financial reporting misconduct: evidence from China’s CPA certification reform” — Jie Zhou, Hui Liu, Vivek Mande (2026/12/16) https://doi.org/10.1108/maj-10-2026-5917
 - How auditor risk education shapes corporate financial reporting misconduct: evidence from China’s CPA certification reform — Haowei Wang, Zhifang Su, Weixing Cai (2026/12/14) https://doi.org/10.1108/maj-02-2026-5232
@@ -147,6 +151,7 @@
 
 ## Review of Financial Studies (ABDC A* / ABS 4)
 
+- Lending by Servicing: Monetary Policy Transmission through Shadow Banks — Isha Agarwal, Malin Hu, Raluca A Roman, Keling Zheng (2026/12/21) https://doi.org/10.1093/rfs/hhag111
 - What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets — Ling Cen, Yanru Han, Jarrad Harford (2026/12/16) https://doi.org/10.1093/rfs/hhag105
 
 ## Journal of Financial and Quantitative Analysis (ABDC A* / ABS 4)
@@ -170,12 +175,20 @@
 - Credit risk in foreign and local currency: Priority rules and correlations — Turalay Kenc, Yerkin Kitapbayev, Emrah Ismail Cevik (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107873
 - Risk aversion and asset market participation: Evidence from micro-level register data — Stig Vinther Møller, Erik Christian Montes Schütte, Tobias Skipper Soussi (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107891
 
+## Financial Analysts Journal (ABDC A / ABS 3)
+
+- The Life Cycle of a Chart-Pattern Signal: Evidence from CNN-Based Price Forecasts — Tomasz Kaczmarek, Kuntara Pukthuanthong (2026/12/21) https://doi.org/10.1080/0015198x.2026.2762040
+
 ## Pacific Basin Finance Journal (ABDC A / ABS 2)
 
 - All talk, no action? Digital decoupling and asset mispricing — Ziyuan Sun, Wenzhe Wu, Yan Zhang, Yehua Huang, Han Sun, Junyi Zhu (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103470
 - Majority-of-the-minority shareholder votes and corporate risk-taking — Wenqian Tan, Xuezhi Zhang, Xuan Zhang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103467
 - Cybersecurity risk and the short-term debt for long-term investment: Evidence from China — Yefeng Zhang, Ka Wai Choi, Xingye Li, Jing Zeng (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103471
 - Inclusive finance and household life satisfaction in China: Evidence from the China Household Finance Survey and news-based big data — Bo Zhang, Xiangrong Wang, Lanbiao Liu, Yedong Wang, Xuyang Zhang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103472
+- Investor heterogeneity and high-frequency order imbalance volatility: Evidence from Taiwan — Hong-Gia Huang, Ching-Chi Hsu, Wei-Che Tsai (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103474
+- Localized natural disaster risk and corporate financing costs: Evidence from the primary bond market — Guowei Cai, Ruishan Zhang, Tianshuo Wang, Hongjie Fan (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103475
+- Ambiguity and asset pricing: Evidence from Chinese stock market — Hongquan Li, Zhihong Yi, Yang Yang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103469
+- Administrative monopoly regulation and executive excess compensation: Evidence from China's fair competition review system — Lirong Zhang, Weiping Li, Yunqi Xu, Zhanhao Liu (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103468
 
 ## Journal of the Japanese and International Economies (ABDC A / ABS 2)
 
@@ -212,3 +225,6 @@
 - Overconfidence, Gender, and AI Adoption Intentions — Woohee Choi, Liu Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111258
 - Green bond standards and issuance pricing: when voluntary commitment becomes mandatory — Jichen Yang, Ye Ji (2026/12/01) https://doi.org/10.1016/j.frl.2026.111260
 - Credit expansion opportunities and household finance — Hyun-Tak Lee, Seyoung Park, Byung-Geun Choi (2026/12/01) https://doi.org/10.1016/j.frl.2026.111222
+- Extreme Climate Shocks and the Financial Linkage of International Food Prices — Ru Wang, Dong Han (2026/12/01) https://doi.org/10.1016/j.frl.2026.111263
+- Urban Investment Bonds and Maturity Mismatch in Investment and Financing of Real Enterprises — Zhenyu Chen, Yu Chen, Yang Hu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111262
+- A closed-form solution for the length of Endogenous credit cycles — Hao Wang, Xiaohao Liang, Zijian Feng, Yougui Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111240
