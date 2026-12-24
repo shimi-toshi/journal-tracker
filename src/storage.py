@@ -95,7 +95,6 @@ class PaperStorage:
             # 移行済みなら何も書かない（DBファイルのバイト列を変えず、git に差分を出さない）
             if current_version != SCHEMA_VERSION:
                 self._set_schema_version(conn, SCHEMA_VERSION)
-            conn.commit()
 
     @staticmethod
     def _init_meta_table(conn: sqlite3.Connection):
@@ -250,7 +249,6 @@ class PaperStorage:
                 if cursor.rowcount == 1:
                     new_papers.append(paper)
                     logger.info(f"New paper saved: {paper.title[:50]}...")
-            conn.commit()
         return new_papers
 
     def mark_notified(self, papers: list[Paper]):
@@ -261,7 +259,6 @@ class PaperStorage:
                     "UPDATE papers SET notified = 1 WHERE unique_id = ?",
                     (paper.unique_id,)
                 )
-            conn.commit()
 
     @staticmethod
     def _parse_authors(raw_authors: str | None) -> list[str]:
@@ -277,25 +274,6 @@ class PaperStorage:
             pass
 
         return [author.strip() for author in raw_authors.split(",") if author.strip()]
-
-    def get_unnotified(self) -> Iterator[Paper]:
-        """未通知の論文を取得"""
-        with self._connect() as conn:
-            conn.row_factory = sqlite3.Row
-            cursor = conn.execute(
-                "SELECT * FROM papers WHERE notified = 0 ORDER BY fetched_at DESC"
-            )
-            for row in cursor:
-                yield Paper(
-                    title=row["title"],
-                    journal_name=row["journal_name"],
-                    authors=self._parse_authors(row["authors"]),
-                    abstract=row["abstract"] or "",
-                    doi=row["doi"] or "",
-                    url=row["url"] or "",
-                    published_date=datetime.fromisoformat(row["published_date"]) if row["published_date"] else None,
-                    fetched_at=datetime.fromisoformat(row["fetched_at"]) if row["fetched_at"] else None,
-                )
 
     def get_recent_papers(
         self,
@@ -388,7 +366,6 @@ class PaperStorage:
                         """,
                         (name, now, now),
                     )
-            conn.commit()
 
     @staticmethod
     def _last_success_by_journal(conn: sqlite3.Connection) -> dict[str, str]:

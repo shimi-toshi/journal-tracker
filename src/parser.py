@@ -116,20 +116,6 @@ class Paper:
         normalized_journal = " ".join(self.journal_name.split()).lower()
         return hashlib.md5(f"{normalized_title}:{normalized_journal}".encode()).hexdigest()
 
-    def to_dict(self) -> dict:
-        """辞書形式に変換"""
-        return {
-            "title": self.title,
-            "journal_name": self.journal_name,
-            "authors": self.authors,
-            "abstract": self.abstract,
-            "doi": self.doi,
-            "url": self.url,
-            "published_date": self.published_date.isoformat() if self.published_date else None,
-            "fetched_at": self.fetched_at.isoformat() if self.fetched_at else None,
-            "unique_id": self.unique_id,
-        }
-
 
 @dataclass
 class Journal:

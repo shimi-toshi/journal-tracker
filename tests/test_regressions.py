@@ -1,5 +1,6 @@
 import sqlite3
 import tempfile
+from contextlib import closing
 from pathlib import Path
 from unittest.mock import Mock, patch
 
@@ -93,7 +94,7 @@ def test_storage_authors_json_roundtrip_and_backward_compat():
         rows = storage.get_recent_papers(days=1)
         assert rows[0].authors == ["Smith, Jr., John", "Alice"]
 
-        with sqlite3.connect(db_path) as conn:
+        with closing(sqlite3.connect(db_path)) as conn:
             conn.execute(
                 """
                 INSERT INTO papers (unique_id, title, journal_name, authors, abstract, doi, url, published_date, fetched_at, notified)
@@ -103,7 +104,7 @@ def test_storage_authors_json_roundtrip_and_backward_compat():
             )
             conn.commit()
 
-        legacy = [p for p in storage.get_unnotified() if p.title == "Legacy"][0]
+        legacy = [p for p in storage.get_recent_papers(days=3) if p.title == "Legacy"][0]
         assert legacy.authors == ["Author One", "Author Two"]
 
 
@@ -126,7 +127,7 @@ def test_crossref_date_fallback_order_and_invalid_date_skip():
 def test_storage_migrates_old_schema_backfills_and_sets_version():
     with tempfile.TemporaryDirectory() as td:
         db_path = Path(td) / "papers.db"
-        with sqlite3.connect(db_path) as conn:
+        with closing(sqlite3.connect(db_path)) as conn:
             conn.execute(
                 """
                 CREATE TABLE papers (
@@ -154,7 +155,7 @@ def test_storage_migrates_old_schema_backfills_and_sets_version():
 
         PaperStorage(db_path)
 
-        with sqlite3.connect(db_path) as conn:
+        with closing(sqlite3.connect(db_path)) as conn:
             cols = {row[1] for row in conn.execute("PRAGMA table_info(papers)")}
             assert "normalized_doi" in cols
             assert "normalized_url" in cols
@@ -173,7 +174,7 @@ def test_unique_index_on_normalized_doi_blocks_duplicate_legacy_rows_and_is_new_
         db_path = Path(td) / "papers.db"
         storage = PaperStorage(db_path)
 
-        with sqlite3.connect(db_path) as conn:
+        with closing(sqlite3.connect(db_path)) as conn:
             conn.execute(
                 """
                 INSERT INTO papers (unique_id, normalized_doi, title, journal_name, authors, abstract, doi, url, published_date, fetched_at, notified)
@@ -283,7 +284,7 @@ def test_fetcher_sleeps_between_journals_but_not_after_last():
     fetcher = PaperFetcher(config)
     journals = [Journal(name="A"), Journal(name="B")]
 
-    with patch("src.fetcher.time.sleep") as mocked_sleep:
+    with patch("src.fetcher.time.sleep") as mocked_sleep, patch("src.fetcher.time.monotonic", return_value=0.0):
         papers = list(fetcher.fetch_all(journals))
 
     assert papers == []
@@ -426,13 +427,13 @@ def test_dry_run_does_not_write_to_database():
                 return main()
 
         def paper_count():
-            with sqlite3.connect(db_path) as conn:
+            with closing(sqlite3.connect(db_path)) as conn:
                 return conn.execute("SELECT COUNT(*) FROM papers").fetchone()[0]
 
         # dry-runではDBに保存されず、journal_statusも更新されない
         assert run_main(["prog", "--config", str(config_path), "--dry-run"]) == 0
         assert paper_count() == 0
-        with sqlite3.connect(db_path) as conn:
+        with closing(sqlite3.connect(db_path)) as conn:
             assert conn.execute("SELECT COUNT(*) FROM journal_status").fetchone()[0] == 0
 
         # 本番実行では同じ論文が新着として保存される（dry-runに消費されていない）

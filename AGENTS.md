@@ -84,7 +84,7 @@ journal_status(journal_name TEXT PK, last_success_at, last_error_at, last_error_
 |---|---|---|
 | `fetch.days_back` | 7 | 通常の取得窓（CrossRef初回登録日基準） |
 | `fetch.max_catchup_days` | 30 | キャッチアップの上限日数 |
-| `fetch.timeout` / `fetch.rate_limit_seconds` | 30 / 1.0 | HTTPタイムアウト / 誌間の待機 |
+| `fetch.timeout` / `fetch.rate_limit_seconds` | 30 / 1.0 | HTTPタイムアウト / 照会の開始から次の開始までの最低間隔（応答時間を含む。リトライ・失敗の後は丸ごと待つ） |
 | `filter.exclude_title_patterns` | Editorial Board 等 | 論文以外の除外（先頭一致の正規表現・大小無視） |
 | `filter.journal_departments` | Management Science: accounting, finance | 掲載分野が広い誌を要旨末尾の「accepted by 編集者名, 部門名.」で絞る。部門名が明記され、キーワードを含まない論文だけを保存しない（書式が変わったら絞り込まれず全件残る）。除外数は `last_run.json` の `excluded_out_of_scope_count` |
 | `html_export.days_back` | 7 | 既定表示日数・latest.md の期間 |
@@ -139,12 +139,11 @@ journal_status(journal_name TEXT PK, last_success_at, last_error_at, last_error_
 
 | 優先 | 課題 | 詳細・想定方針 |
 |---|---|---|
-| 低 | Windows では `tests/test_regressions.py` の4件が WinError 32 で失敗する（Linux のCIは成功） | テスト側の `sqlite3.connect` が閉じられないまま一時フォルダを削除するため。`contextlib.closing` で囲めば直る見込み |
 | 低 | `diagnose_issn` が「兄弟ISSNがExcelに無い」と出す誌（ARJ, ARA, IJAIM, JAOC, JAAR, JPBAFM, RF, FAJ, JAAF） | 2026-09時点で追加しても取りこぼし0件（現ISSNで網羅）。混入リスクを増やさないため未追加。定期的に取りこぼし件数を再確認 |
-| 低 | DBを毎日コミットするため履歴が肥大（約5MB/日の差分） | データ専用ブランチ or Release アセット or Actions cache への移行を検討。Pages 公開物との整合に注意 |
+| 低 | DBを毎日コミットするため履歴が少しずつ増える | 2026-12-25 時点でGitHub上のリポジトリ全体が約18MB（2026-02 から約330版）で、当面は問題なし。GitHubの警告が出る大きさに近づいたら、データ専用ブランチ or Release アセット or Actions cache への移行を検討。Pages 公開物との整合に注意 |
 | 低 | 月のみの公表日が `YYYY/MM/01` と表示される | 日付精度をDBに保持するスキーマ変更（v4）が必要 |
 | 低 | 旧RSS時代（〜2026-06）の行：DOIなし約1,150件・公表日欠損あり | 表示窓（30日）外なので実害なし。必要なら整理スクリプトを書く |
-| 低 | `notified` 列と `get_unnotified()` は Excel 出力済みフラグにすぎず、ほぼ未使用 | 削除するならスキーマ移行とテスト修正を伴う |
+| 低 | `notified` 列は Excel 出力済みフラグにすぎず、`--stats` の表示以外では未使用 | 削除するならスキーマ移行とテスト修正を伴う |
 | 低 | 依存に上限バージョンが無い（`>=` のみ） | Tests ワークフローで早期検知している。壊れたら上限を付ける |
 | 低 | index.html が約740KB（アブストラクト込み） | 増え続けるなら、アブストラクトを papers.json から遅延読込する設計を検討 |
 | 低 | Excel の "RSS Feed" / "Status" 列は未使用（互換のため必須列に残置） | 列を削除するなら `REQUIRED_JOURNAL_COLUMNS` とテストも更新 |
