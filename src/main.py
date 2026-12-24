@@ -17,10 +17,11 @@ from .exporter import ExcelExporter
 from .fetcher import PaperFetcher
 from .html_exporter import HtmlExporter
 from .storage import PaperStorage
-from .parser import is_excluded_title
+from .parser import is_excluded_title, is_in_department_scope
 from .utils import (
     ensure_data_dir,
     load_config,
+    load_department_filters,
     load_journals_from_excel,
     load_title_exclusions,
     resolve_path,
@@ -205,6 +206,7 @@ def main():
 
         exit_code = 0
         title_exclusions = load_title_exclusions(config)
+        departments = load_department_filters(config)
 
         # 最後の取得成功から days_back 以上空いた誌は、その期間まで遡って取得する（キャッチアップ）
         fetcher = PaperFetcher(config)
@@ -212,7 +214,14 @@ def main():
         # Editorial Board / Issue Information 等の論文以外の項目はDBにも保存しない
         papers = [p for p in fetched if not is_excluded_title(p.title, title_exclusions)]
         excluded_count = len(fetched) - len(papers)
-        logger.info(f"Fetched {len(fetched)} papers ({excluded_count} non-research items excluded)")
+        # 掲載分野が広い誌（Management Science 等）は、設定した担当部門の論文だけを残す
+        in_scope = [p for p in papers if is_in_department_scope(p, departments)]
+        out_of_scope_count = len(papers) - len(in_scope)
+        papers = in_scope
+        logger.info(
+            f"Fetched {len(fetched)} papers ({excluded_count} non-research items"
+            f" and {out_of_scope_count} out-of-scope papers excluded)"
+        )
 
         # dry-runではDBに保存しない（保存すると新着が消費され、次回本番実行の出力から漏れる）
         if args.dry_run:
@@ -268,6 +277,7 @@ def main():
             "journals_total": len(journals),
             "fetched_count": len(fetched),
             "excluded_non_research_count": excluded_count,
+            "excluded_out_of_scope_count": out_of_scope_count,
             "inserted_count": len(new_papers),
             "failed_journals": fetcher.last_run_stats.failed_journals,
             "failed_journals_count": len(fetcher.last_run_stats.failed_journals),

@@ -15,6 +15,10 @@ BLOCK_TAG_PATTERN = re.compile(r"</?(?:jats:)?(?:p|title|sec|br|div|list|list-it
 MARKUP_TAG_PATTERN = re.compile(r"<[^>]+>")
 # 旧RSS由来の脚注リンク（<a ...><sup>1</sup></a>）は中身ごと除去する
 FOOTNOTE_LINK_PATTERN = re.compile(r"<a\b[^>]*>.*?</a>", re.IGNORECASE | re.DOTALL)
+# Management Science の要旨末尾 "This paper was accepted by 編集者名, 部門名." の部分
+ACCEPTED_BY_PATTERN = re.compile(r"\baccepted by (.+)", re.IGNORECASE)
+# 上の文の終わり（"D. J. Wu" のようなイニシャルのピリオドでは切らない）
+ACCEPTED_BY_END_PATTERN = re.compile(r"(?<!\b[A-Z])\.(?:\s|$)|\s(?:Funding|Supplemental Material|History):")
 ABSTRACT_HEADING_PATTERN = re.compile(r"^(?:abstract|summary)\s*[:.]?\s+", re.IGNORECASE)
 
 
@@ -45,6 +49,24 @@ def is_excluded_title(title: str, patterns: list[re.Pattern]) -> bool:
     """論文以外の項目（Editorial Board, Issue Information 等）かを判定（先頭一致）"""
     cleaned = clean_markup(title)
     return any(p.match(cleaned) for p in patterns)
+
+
+def is_in_department_scope(paper: "Paper", departments: dict[str, list[str]]) -> bool:
+    """掲載分野が広い誌の論文が、設定した担当部門のものかを要旨の記載から判定する。
+
+    departments: {誌名: [残す部門名のキーワード]}。設定の無い誌は常に対象。
+    取りこぼしを防ぐため、部門名が明記され、かつキーワードを含まないときだけ対象外とする
+    （要旨なし・部門の記載なし・「for the Special Issue on ...」形式は残す）。
+    """
+    keywords = departments.get(paper.journal_name)
+    match = ACCEPTED_BY_PATTERN.search(clean_markup(paper.abstract))
+    if not keywords or not match:
+        return True
+    statement = ACCEPTED_BY_END_PATTERN.split(match.group(1), maxsplit=1)[0]
+    _, comma, department = statement.partition(",")
+    if not comma:
+        return True
+    return any(re.search(rf"\b{re.escape(k)}\b", department, re.IGNORECASE) for k in keywords)
 
 
 def normalize_doi(doi: str) -> str:

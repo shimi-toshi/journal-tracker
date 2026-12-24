@@ -43,11 +43,22 @@ filter:
     - '^announcements?$'
     - '^american finance association$'
     - '^acknowledge?ments?$'
-    - '^(front|back) matter$'
+    - '^(front|back) ?matter$'
     - '^masthead$'
     - '^table of contents$'
     - '^call for papers\b'
     - '^\d{4} excellence in refereeing$'
     - '^\d{4} report to readers$'
+    - '^book reviews?$'
+    - '^author index\b'
+    - '.*\breviewer recognition\b'
+    - '.*\bexcellence in reviewing \d{4}$'
+    - '^\d{4} reviewers\b'
+    - '^reviewers \d{4}$'
+    - '^\d{4} .*\bservice awards$'
+  # 掲載分野が広い誌を、要旨末尾の "accepted by 編集者名, 部門名." で絞り込む（誌名はExcelと一致させる）。
+  # 部門名が明記され、下のどれも含まない論文だけを保存しない。記載が無いものは残す
+  journal_departments:
+    Management Science: [accounting, finance]
 
 google_analytics: G-QJXZKZBS7D

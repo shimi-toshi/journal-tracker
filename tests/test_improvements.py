@@ -14,9 +14,13 @@ from scripts.status_report import build_report
 from src.fetcher import CrossRefFetcher, PaperFetcher
 from src.html_exporter import HtmlExporter
 from src.main import main
-from src.parser import Journal, Paper, clean_abstract, clean_markup, compile_title_patterns, is_excluded_title
+from src.parser import (
+    Journal, Paper, clean_abstract, clean_markup, compile_title_patterns, is_excluded_title, is_in_department_scope,
+)
 from src.storage import PaperStorage
-from src.utils import load_config, load_journals_from_excel, load_title_exclusions
+from src.utils import (
+    get_project_root, load_config, load_department_filters, load_journals_from_excel, load_title_exclusions,
+)
 
 JOURNAL_COLUMNS = [
     "Journal Title", "Abbrev", "Publisher", "Journal URL", "RSS Feed", "Online ISSN", "Print ISSN", "Status",
@@ -108,12 +112,79 @@ def test_crossref_query_uses_max_rows_and_select():
 def test_title_exclusions_from_project_config():
     patterns = load_title_exclusions(load_config())
     for title in ["Editorial Board", "ISSUE INFORMATION", "Issue Information ‐ TOC", "ANNOUNCEMENTS",
-                  "AMERICAN FINANCE ASSOCIATION", "Acknowledgement", "2025 Excellence in Refereeing"]:
+                  "AMERICAN FINANCE ASSOCIATION", "Acknowledgement", "2025 Excellence in Refereeing",
+                  "Book Review", "Book Reviews", "Front Matter", "Frontmatter", "Author Index Volume 61 (2026)",
+                  "CAR 2026 Reviewer Recognition / Reconnaissance des réviseurs 2026 de RCC",
+                  "The Journal of International Accounting, Auditing and Taxation (JIAAT) excellence in reviewing 2025",
+                  "2025 Reviewers and Guest Editors", "Reviewers 2025", "2026 Management Science Service Awards"]:
         assert is_excluded_title(title, patterns), title
     # 訂正記事・通常の論文・誌名を含む論文タイトルは除外しない
     for title in ["Erratum to: Audit fees", "Corrigendum", "Editorial board independence and earnings quality",
-                  "The American Finance Association at 85"]:
+                  "The American Finance Association at 85", "Book reviews and analyst reputation",
+                  "Reviewers 2025 and beyond: peer review in accounting",
+                  "The Handbook of Experimental Economics: A Review Essay."]:
         assert not is_excluded_title(title, patterns), title
+
+
+def test_project_journal_list():
+    # 書籍シリーズ（CrossRefの種別が book-series）は論文誌ではないため対象外
+    journals = load_journals_from_excel(get_project_root() / "Accounting_Journals_URL_List.xlsx")
+    names = {j.name for j in journals}
+    assert len(journals) == len(names) == 68
+    assert not names & {"Advances in Accounting Behavioral Research", "Advances in Management Accounting"}
+    assert {"Advances in Accounting", "Foundations and Trends in Accounting"} <= names
+
+
+# ---- 掲載分野が広い誌の部門による絞り込み ---------------------------------------------
+
+def test_department_scope_from_project_config():
+    departments = load_department_filters(load_config())
+    ms = "Management Science"
+    # 絞り込み対象の誌名はExcelの誌名と一致していること（不一致だと黙って絞り込まれない）
+    journals = load_journals_from_excel(get_project_root() / "Accounting_Journals_URL_List.xlsx")
+    assert set(departments) <= {j.name for j in journals}
+
+    keep = [
+        "We study taxes. This paper was accepted by Suraj Srinivasan, accounting.",
+        "This paper was accepted by D. J. Wu, Finance. Funding: Supported by X.",
+        "This paper was accepted by Will Cong for the Special Issue on Digital Finance. Funding: Y, Z.",
+        "This paper was accepted by Lin William Cong, Virtual Special Issue on Digital Finance.",
+        "This paper was accepted by Christoph Loch. Funding: D. Zantedeschi thanks A, marketing.",
+        "部門の記載がない要旨",
+        "",
+    ]
+    drop = [
+        "This paper was accepted by Jean-Pierre Dubé, marketing.",
+        "This paper was accepted by D. J. Wu, information systems. Funding: The Finance Center, accounting.",
+        "This paper was accepted by Maria Guadalupe, business strategy Supplemental Material: finance data",
+        "This paper was accepted by Dube, Jean-Pierre, marketing. Supplemental Material: The appendix.",
+    ]
+    for abstract in keep:
+        assert is_in_department_scope(Paper(title="T", journal_name=ms, abstract=abstract), departments), abstract
+    for abstract in drop:
+        assert not is_in_department_scope(Paper(title="T", journal_name=ms, abstract=abstract), departments), abstract
+        # 設定に無い誌は絞り込まない
+        assert is_in_department_scope(Paper(title="T", journal_name="J", abstract=abstract), departments)
+
+
+def test_out_of_scope_papers_are_not_saved(tmp_path):
+    excel_path = tmp_path / "journals.xlsx"
+    _write_journals(excel_path, [{"Journal Title": "Broad", "Online ISSN": "1234-5678"}])
+    config = _config(tmp_path, excel_path)
+    config["filter"]["journal_departments"] = {"Broad": ["accounting"]}
+    config_path = tmp_path / "config.yaml"
+    config_path.write_text(yaml.safe_dump(config), encoding="utf-8")
+    papers = [
+        Paper(title="In", journal_name="Broad", doi="10.1/in", abstract="accepted by A B, accounting."),
+        Paper(title="Out", journal_name="Broad", doi="10.1/out", abstract="accepted by A B, marketing."),
+    ]
+    with patch.object(CrossRefFetcher, "fetch", lambda self, journal, days_back=7: iter(papers)), \
+            patch("sys.argv", ["main", "--config", str(config_path)]):
+        assert main() == 0
+    storage = PaperStorage(tmp_path / "papers.db")
+    assert [p.title for p in storage.get_recent_papers(days=7)] == ["In"]
+    report = json.loads((tmp_path / "last_run.json").read_text(encoding="utf-8"))
+    assert report["excluded_out_of_scope_count"] == 1
 
 
 def test_get_recent_papers_applies_title_exclusion_and_lag_guard(tmp_path):
