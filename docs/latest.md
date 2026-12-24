@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-23 09:33 (JST)
-- 対象: 2026-12-17 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 80件 / 全67誌
+- 生成日時: 2026-12-24 09:24 (JST)
+- 対象: 2026-12-18 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 79件 / 全67誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -20,6 +20,8 @@
 
 ## Contemporary Accounting Research (ABDC A* / ABS 4)
 
+- Divided Comfort Across the Audit Hierarchy: An Ethnographic Study of Carbon Emissions Limited Assurance — Camille Gaudy, Erica Pimentel, Bertrand Malsch, Charles H. Cho (2026/12/23) https://doi.org/10.1111/1911-3846.70108
+- The Trust Dilemma: Do CEO Vulnerability Disclosures Attract or Alarm Individual Investors? — Farzaneh Mahmoudi, Nick Seybert (2026/12/22) https://doi.org/10.1111/1911-3846.70112
 - Communicating ESG Outcomes to Employees: The Role of Language Formality in Shaping Employee–Firm Relationships — Kathryn Brightbill, Zhiping (Kyle) Mao, Todd Thornock (2026/12/21) https://doi.org/10.1111/1911-3846.70110
 - CAR 2026 Reviewer Recognition / Reconnaissance des réviseurs 2026 de RCC (2026/12/01) https://doi.org/10.1111/1911-3846.70106
 
@@ -27,9 +29,9 @@
 
 - Incongruent CEO facial expressions and analyst forecast dispersion — Elizabeth Blankespoor, Mingming Ji, Jeffrey Ng, Jingran Zhao (2026/12/17) https://doi.org/10.1007/s11142-026-10002-3
 
-## Auditing: A Journal of Practice and Theory (ABDC A* / ABS 3)
+## Accounting Auditing and Accountability Journal (ABDC A* / ABS 3)
 
-- A Model for Audit Firm Expansion into New Audit Spaces: The Case of the Blockchain Space — Erica Pimentel, Mélissa Fortin, Luminita Enache, Zhongwei Huang, Rucsandra Moldovan (2026/12/01) https://doi.org/10.2308/ajpt-2024-122
+- Multiple liminality and ethical conduct: evidence from management consulting — Jeanette Hartley, Giacomo Carli, Maria Rita Tagliaventi (2026/12/24) https://doi.org/10.1108/aaaj-12-2025-8628
 
 ## British Accounting Review (ABDC A* / ABS 3)
 
@@ -38,6 +40,10 @@
 - Finding a Middle Ground: The Effect of Comply-or-Explain Regulation on Managers’ ESG Risk Disclosures — Abdifatah Ahmed Haji, Paul James Coram, Indrit Troshani (2026/12/01) https://doi.org/10.1016/j.bar.2026.102013
 - The economic effect of IFRS 9 on loan pricing: Evidence from loan-level data — Antonio Arfè, Marco Maria Mattei, Matteo Merlo, Petya Platikanova (2026/12/01) https://doi.org/10.1016/j.bar.2026.102010
 - Who Is Paying the Price? Spillover Effects of Legal Protection of Trade Secrets on Corporate Investment — Yi Shi, Haiyan Jiang, Carl Shen (2026/12/01) https://doi.org/10.1016/j.bar.2026.102012
+
+## Journal of Business Finance & Accounting (ABDC A* / ABS 3)
+
+- Equity Issuance and Cash Savings: The Priming‐the‐Pump View — Heejung Choi, Sadok El Ghoul, Omrane Guedhami, Hyunseok Kim, Jungwon Suh (2026/12/23) https://doi.org/10.1111/jbfa.70099
 
 ## Management Accounting Research (ABDC A* / ABS 3)
 
@@ -65,6 +71,10 @@
 - The spill-over effects of listed companies' mandatory auditor rotation rule on group subsidiaries — Elena Cantù, Maria Elena Olante, Angela Pettinicchio, Alessandra Scimeca (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107502
 - The extent and impact of loan loss provisioning discretion within the U.S. credit union industry — Steven E. Kozlowski, M. Kabir Hassan, Alec Melotto, José Antonio Pérez-Amuedo (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107505
 
+## Journal of Accounting Literature (ABDC A / ABS 3)
+
+- Can analysts learn from difficult target setting? — Pengyu Yang, Hong Zhu, Suyao Liu, Nan Xia (2026/12/24) https://doi.org/10.1108/jal-03-2026-0175
+
 ## Journal of International Accounting, Auditing and Taxation (ABDC B / ABS 3)
 
 - Cost behavior under cash and accrual accounting: a study on cost asymmetry at the local government level — Vasilios-Christos Naoum, Sotirios Karatzimas, Paschalis Seretis (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100803
@@ -90,25 +100,18 @@
 - Auditor expertise in foreign accounting standards and audit quality — Baolei Qi, Fei Yan, Joseph H. Zhang (2026/12/24) https://doi.org/10.1108/maj-04-2026-5429
 - Climate risk and auditor-client mismatch: evidence from investor pressure and proactive audit upgrading — YongYuan Chen, Kung-Cheng Ho (2026/12/21) https://doi.org/10.1108/maj-02-2026-5275
 - The impact of non-accounting-related lawsuits against audit–clients on audit quality — Stavriana Hadjigavriel, James C. Hansen (2026/12/21) https://doi.org/10.1108/maj-04-2026-5383
-- Punish one to warn a hundred: the externalities of government accounting supervision — Miaomiao Yue, Weixing Cai, Yuqi Pu, Xi Bai (2026/12/18) https://doi.org/10.1108/maj-01-2026-5187
+
+## Accounting Research Journal (ABDC B / ABS 2)
+
+- Imprinting the gatekeeper: accounting firm experience, tax governance, and corporate financial fraud — Zhi Long, Xikai Chen, Zhiyang Shen, Shihu Zhong (2026/12/24) https://doi.org/10.1108/arj-07-2026-0680
 
 ## International Journal of Accounting and Information Management (ABDC B / ABS 2)
 
-- ESG disclosure–performance decoupling and voluntary integrated reporting — Miguel Luzia, Rúben M.T. Peixinho, Inna Choban de Sousa Paiva (2026/12/17) https://doi.org/10.1108/ijaim-07-2026-0294
-
-## International Journal of Disclosure and Governance (ABDC B / ABS 2)
-
-- Voluntary XBRL reporting, accounting credibility and market outcomes: evidence from Africa — Idorenyin J. Okon, Adeolu O. Adewuyi (2026/12/16) https://doi.org/10.1057/s41310-026-00448-x
-
-## International Journal of Managerial and Financial Accounting (ABDC B / ABS 2)
-
-- An empirical correlation between types of organisational culture and internal audit effectiveness — George Drogalas, Petros Lois, Alkis Thrassou, Eleni Kourti (2027/01/01) https://doi.org/10.1504/ijmfa.2027.158159
-- Moderating or mediating effects Corporate governance mechanisms towards earnings management — Sourour Hazami Ammar, Malika Neifar (2027/01/01) https://doi.org/10.1504/ijmfa.2027.158158
-- Fintech to improve service division efficiency in Indian private general liability insurance providers — S. Baby Latha, C.D. Nandakumar, A. Saibulla (2027/01/01) https://doi.org/10.1504/ijmfa.2027.158157
-- The effect of adopting IFRS on tax avoidance considering the moderating role of managerial and financial factors and firm size — Mohammad Ebrahimi, Nasrin Gharibi (2027/01/01) https://doi.org/10.1504/ijmfa.2027.158160
+- Do bond ratings reflect climate risk? Evidence from China’s bond market — Jingyi Guan, Xiaoyi Zhuang, Jiazhuo Wang (2026/12/24) https://doi.org/10.1108/ijaim-09-2025-0319
 
 ## Journal of Accounting in Emerging Economies (ABDC B / ABS 2)
 
+- Key audit matters and audit timeliness under geopolitical disruption: evidence from an institutionally fragile market — Razan Namoura, Jawad Zaki Eleyan, Raed Abdelhaq, Muiz Abu Alia (2026/12/24) https://doi.org/10.1108/jaee-04-2026-0315
 - Virtual threads and real burdens: supply chains in digitalization and cost stickiness — Yongfei Han, Tiantian Wei (2026/12/21) https://doi.org/10.1108/jaee-03-2025-0152
 
 ## Sustainability Accounting, Management and Policy Journal (ABDC B / ABS 2)
@@ -164,9 +167,6 @@
 ## Finance Research Letters (ABDC A / ABS 2)
 
 - The expected worst of 56: A sampling rule for expected shortfall — Kemal Guler (2027/01/01) https://doi.org/10.1016/j.frl.2026.111225
-- A badge of stability? “Little Giant” certification and stock price crash risk — Zhaofei Liu, Lishan Chen (2026/12/01) https://doi.org/10.1016/j.frl.2026.111254
-- Restrictions on Managerial Outside Employment Opportunities and Corporate Social Responsibility — Cansu Iskenderoglu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111237
-- When gold fails as a safe haven: Oil, the dollar, and market responses to Trump’s Iran posts — Rabeya Khatoon (2026/12/01) https://doi.org/10.1016/j.frl.2026.111220
 - Local Policy Risk and Corporate Social Responsibility — Erdem Ucar, Aslihan Gizem Korkmaz (2026/12/01) https://doi.org/10.1016/j.frl.2026.111257
 - Silent implementation shortfall in LLM-written trading code — Siyu Wang, Yuecheng He, Varstern Yifan Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111219
 - Realistic entry prices turn apparent polymarket copy-trading profits into losses — Silviu Burz, Costin-Gabriel Chiru, Traian Rebedea (2026/12/01) https://doi.org/10.1016/j.frl.2026.111223
@@ -183,3 +183,5 @@
 - Top Executives' Green Awareness and Corporate Carbon Emission Reduction: The Amplifying Role of China's ESER Demonstration-City Policy — Ruochen Li, Lihao Liu, Yang Liu, Linna Ji (2026/12/01) https://doi.org/10.1016/j.frl.2026.111265
 - Corporate Organizational Inertia, Long-Term Accumulation of Financial Capital, and the Degree of Strategic Aggressiveness of Listed Firms — Chunxi He, Chaleun Vongmileuth, Fengshuo Qiu, Ying Zhang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111269
 - Corrigendum to ‘The impact of financial openness on regional economic growth: the mediating role of foreign trade’ \[Finance Research Letters (86) Part D 108599\] — Shuang Liu, Yuchen Li, Kang Huang, Chunzi Zhao, Guangyi Jin (2026/12/01) https://doi.org/10.1016/j.frl.2026.111148
+- Disagreement in ESG Ratings and Supply-Chain Trade Credit Financing: Assessing the Value of Environmental Courts — JingChao Zhao (2026/12/01) https://doi.org/10.1016/j.frl.2026.111272
+- Flexible employment and corporate value creation efficiency: A venture capital perspective? — Lina Hao, Xiaofeng Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111271
