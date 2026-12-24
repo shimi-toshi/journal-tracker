@@ -93,6 +93,16 @@
 | Journal of the Japanese and International Economies | JJIE | A | 2 | - | Q1 |
 | Finance Research Letters | FRL | A | 2 | - | Q1 |
 
+### Management & Business Ethics Journals
+
+| Journal Title | Abbrev | ABDC | ABS | SJR-Accounting | SJR-Finance |
+|---|---|---|---|---|---|
+| Management Science | MS | A* | 4* | - | - |
+| Strategic Management Journal | SMJ | A* | 4* | - | - |
+| Journal of Business Ethics | JBE | A | 3 | - | - |
+
+> Management Science は掲載分野が広いため、会計・ファイナンス部門が担当した論文（要旨に担当部門の記載がない論文を含む）のみを掲載しています。
+
 ## 機能
 
 - 上記の全誌について、CrossRef に新しく登録された論文を毎日 5 時頃（JST）に取得して一覧化

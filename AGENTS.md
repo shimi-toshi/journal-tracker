@@ -16,7 +16,7 @@ Claude Code on the web では `.claude/settings.json` の SessionStart フック
 
 ## 1. 目的と不変条件
 
-**目的**：会計・ファイナンス主要誌（`Accounting_Journals_URL_List.xlsx` の65誌）の新着論文を、**漏れなく・誤りなく**毎日集め、
+**目的**：会計・ファイナンス主要誌（`Accounting_Journals_URL_List.xlsx` の68誌）の新着論文を、**漏れなく・誤りなく**毎日集め、
 GitHub Pages（https://shimi-toshi.github.io/journal-tracker/ ）に公開する。利用者は会計学（財務会計）の研究者。
 
 次の設計判断は過去の事故から導いたもの。**理由を理解せずに変えないこと**（変える場合はPRで根拠を示す）。
@@ -39,7 +39,7 @@ GitHub Pages（https://shimi-toshi.github.io/journal-tracker/ ）に公開する
 ```
 Accounting_Journals_URL_List.xlsx ─(utils.load_journals_from_excel)→ list[Journal]
   → PaperFetcher.fetch_all (CrossRef /works, 誌ごとにキャッチアップ窓)
-  → タイトル除外 → PaperStorage.save_batch (SQLite, 重複はDB制約で排除) → 新着
+  → タイトル除外 → 担当部門の絞り込み（Management Science のみ） → PaperStorage.save_batch (SQLite, 重複はDB制約で排除) → 新着
   → ExcelExporter (output/new_papers_YYYYMMDD.xlsx, CIでは捨てられる)
   → PaperStorage.update_journal_status (誌別の成否)
   → get_recent_papers(30日, ラグ除外, タイトル除外) + get_failing_journals
@@ -51,7 +51,7 @@ Accounting_Journals_URL_List.xlsx ─(utils.load_journals_from_excel)→ list[Jo
 |---|---|
 | `src/main.py` | CLI・オーケストレーション・`run_self_check` |
 | `src/fetcher.py` | `CrossRefFetcher`（1誌1リクエスト、rows=1000、429/5xxリトライ）、`PaperFetcher`（全誌ループ・キャッチアップ・統計） |
-| `src/parser.py` | `Paper`/`Journal`、`normalize_doi/url`、`clean_markup/clean_abstract`、`is_excluded_title` |
+| `src/parser.py` | `Paper`/`Journal`、`normalize_doi/url`、`clean_markup/clean_abstract`、`is_excluded_title`、`is_in_department_scope` |
 | `src/storage.py` | SQLite（`_connect()` で必ずclose）、重複排除、journal_status、長期エラー判定、最終成功日 |
 | `src/html_exporter.py` | 公開ページ一式（HTML＋AI向け Markdown/JSON/llms.txt） |
 | `src/exporter.py` | Excel出力 |
@@ -86,6 +86,7 @@ journal_status(journal_name TEXT PK, last_success_at, last_error_at, last_error_
 | `fetch.max_catchup_days` | 30 | キャッチアップの上限日数 |
 | `fetch.timeout` / `fetch.rate_limit_seconds` | 30 / 1.0 | HTTPタイムアウト / 誌間の待機 |
 | `filter.exclude_title_patterns` | Editorial Board 等 | 論文以外の除外（先頭一致の正規表現・大小無視） |
+| `filter.journal_departments` | Management Science: accounting, finance | 掲載分野が広い誌を要旨末尾の「accepted by 編集者名, 部門名.」で絞る。部門名が明記され、キーワードを含まない論文だけを保存しない（書式が変わったら絞り込まれず全件残る）。除外数は `last_run.json` の `excluded_out_of_scope_count` |
 | `html_export.days_back` | 7 | 既定表示日数・latest.md の期間 |
 | `html_export.selectable_days_range` | [1, 30] | スライダー範囲。上限が papers.json・DB取得期間 |
 | `html_export.max_publication_lag_days` | 60 | バックカタログ除外の閾値 |

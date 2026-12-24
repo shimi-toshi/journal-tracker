@@ -187,7 +187,8 @@ def _print_text(report: dict) -> None:
     print("\n[直近の実行 (data/last_run.json)]")
     if last_run:
         keys = ("started_at", "duration_sec", "fetched_count", "inserted_count",
-                "excluded_non_research_count", "failed_journals_count", "catchup_journals", "exit_code")
+                "excluded_non_research_count", "excluded_out_of_scope_count", "failed_journals_count",
+                "catchup_journals", "exit_code")
         for k in keys:
             if k in last_run:
                 print(f"  {k}: {last_run[k]}")

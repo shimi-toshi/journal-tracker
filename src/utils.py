@@ -110,3 +110,8 @@ def ensure_data_dir(config: dict) -> Path:
 def load_title_exclusions(config: dict) -> list[re.Pattern]:
     """論文以外の項目（Editorial Board 等）を除外するタイトル正規表現を設定から読み込む"""
     return compile_title_patterns(config.get("filter", {}).get("exclude_title_patterns", []))
+
+
+def load_department_filters(config: dict) -> dict[str, list[str]]:
+    """担当部門で絞り込む誌と、残す部門名のキーワードを設定から読み込む"""
+    return config.get("filter", {}).get("journal_departments") or {}
