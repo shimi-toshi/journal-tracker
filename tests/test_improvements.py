@@ -135,6 +135,58 @@ def test_project_journal_list():
     assert {"Advances in Accounting", "Foundations and Trends in Accounting"} <= names
 
 
+# ---- CrossRefへの照会間隔 -------------------------------------------------------------
+
+def _run_with_fake_clock(durations: list[float], retried: tuple = (), failed: tuple = ()):
+    """応答に durations 秒かかる照会を順に流し、照会開始時刻のリストと待機時間を返す"""
+    fetcher = PaperFetcher({"fetch": {"rate_limit_seconds": 1.0}})
+    clock = {"now": 100.0}
+    starts, sleeps = [], []
+
+    def fake_fetch(journal, days_back):
+        i = len(starts)
+        starts.append(clock["now"])
+        clock["now"] += durations[i]
+        fetcher.crossref_fetcher.last_retried = i in retried
+        fetcher.crossref_fetcher.last_error = "error" if i in failed else None
+        return iter(())
+
+    def fake_sleep(seconds):
+        sleeps.append(seconds)
+        clock["now"] += seconds
+
+    journals = [Journal(name=f"J{i}", issn="1234-5678") for i in range(len(durations))]
+    with patch.object(fetcher.crossref_fetcher, "fetch", side_effect=fake_fetch), \
+            patch("src.fetcher.time.sleep", side_effect=fake_sleep), \
+            patch("src.fetcher.time.monotonic", side_effect=lambda: clock["now"]):
+        list(fetcher.fetch_all(journals))
+    return starts, sleeps
+
+
+def test_rate_limit_counts_response_time_and_keeps_minimum_interval():
+    starts, sleeps = _run_with_fake_clock([0.25, 3.0, 1.0, 0.5])
+    # 応答が1秒以上かかった照会の後は待たず、速かった照会の後だけ不足分を待つ
+    assert sleeps == [0.75]
+    assert all(b - a >= 1.0 for a, b in zip(starts, starts[1:]))
+
+
+def test_rate_limit_waits_in_full_after_retry_or_failure():
+    # 再試行・失敗の後は最後のリクエストからの経過が分からないため、間隔を丸ごと空ける
+    _, sleeps = _run_with_fake_clock([5.0, 5.0, 5.0, 5.0], retried=(0,), failed=(2,))
+    assert sleeps == [1.0, 1.0]
+
+
+def test_fetch_records_whether_request_was_retried():
+    fetcher = CrossRefFetcher()
+    for history, expected in [((), False), (("429",), True)]:
+        response = Mock()
+        response.json.return_value = {"message": {"items": [], "total-results": 0}}
+        response.raw.retries.history = history
+        with patch.object(fetcher.session, "get", return_value=response):
+            list(fetcher.fetch(Journal(name="J", issn="1234-5678")))
+        assert fetcher.last_retried is expected
+
+
 # ---- 掲載分野が広い誌の部門による絞り込み ---------------------------------------------
 
 def test_department_scope_from_project_config():

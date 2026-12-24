@@ -46,6 +46,7 @@ class CrossRefFetcher:
         self.last_error: str | None = None
         self.last_error_type: str | None = None
         self.last_status_code: int | None = None
+        self.last_retried = False  # 直近の照会で自動リトライが起きたか（照会間隔の計算用）
 
         self.headers = {"User-Agent": f"JournalTracker/1.0 (mailto:{email})" if email else "JournalTracker/1.0"}
 
@@ -107,6 +108,7 @@ class CrossRefFetcher:
         self.last_error = None
         self.last_error_type = None
         self.last_status_code = None
+        self.last_retried = False
 
         issns = journal.issns
         if not issns:
@@ -136,6 +138,8 @@ class CrossRefFetcher:
             }
 
             response = self.session.get(self.WORKS_URL, params=params, headers=self.headers, timeout=self.timeout)
+            retries = getattr(response.raw, "retries", None)
+            self.last_retried = bool(retries and retries.history)
             response.raise_for_status()
 
             message = response.json().get("message", {})
@@ -257,6 +261,18 @@ class PaperFetcher:
         gap_days = (now - last_success).days + 1
         return max(self.days_back, min(self.max_catchup_days, gap_days))
 
+    def _wait_for_rate_limit(self, started: float) -> None:
+        """前の照会の開始から rate_limit_seconds 秒空くまで、不足分だけ待つ。
+
+        応答にかかった時間も間隔に数える（CrossRefの公開枠は「1秒に1回・同時1件」）。
+        リトライや失敗の後は最後のリクエストからの経過が分からないため、丸ごと待つ。
+        """
+        wait = self.rate_limit_seconds
+        if not (self.crossref_fetcher.last_retried or self.crossref_fetcher.last_error):
+            wait -= time.monotonic() - started
+        if wait > 0:
+            time.sleep(wait)
+
     def fetch_all(
         self, journals: list[Journal], last_success: dict[str, datetime] | None = None
     ) -> Iterator[Paper]:
@@ -270,6 +286,7 @@ class PaperFetcher:
         total_journals = len(journals)
         for index, journal in enumerate(journals):
             logger.info(f"Fetching papers from {journal.name}...")
+            started = time.monotonic()
 
             fetched_from_journal = 0
             if journal.issns:
@@ -295,5 +312,5 @@ class PaperFetcher:
                 self.last_run_stats.skipped_journals.append(journal.name)
 
             logger.info(f"Fetched {fetched_from_journal} papers from {journal.name}")
-            if self.rate_limit_seconds > 0 and index < total_journals - 1:
-                time.sleep(self.rate_limit_seconds)  # Rate limiting
+            if index < total_journals - 1:
+                self._wait_for_rate_limit(started)

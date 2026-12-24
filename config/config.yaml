@@ -31,7 +31,7 @@ fetch:
   days_back: 7             # 何日前までの論文を取得するか（CrossRef初回登録日基準）
   max_catchup_days: 30     # 最後の取得成功から間が空いた誌は、この日数を上限に遡って取得する
   timeout: 30              # HTTPリクエストのタイムアウト（秒）
-  rate_limit_seconds: 1.0  # ジャーナル間の待機秒（0で無効）
+  rate_limit_seconds: 1.0  # 照会の開始から次の開始まで最低限空ける秒数（0で無効）
 
 # 論文以外の項目の除外（取得時はDBに保存せず、表示時は既存行も隠す）
 filter:
