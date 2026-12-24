@@ -16,7 +16,7 @@ from src.html_exporter import HtmlExporter
 from src.main import main
 from src.parser import Journal, Paper, clean_abstract, clean_markup, compile_title_patterns, is_excluded_title
 from src.storage import PaperStorage
-from src.utils import load_config, load_journals_from_excel, load_title_exclusions
+from src.utils import get_project_root, load_config, load_journals_from_excel, load_title_exclusions
 
 JOURNAL_COLUMNS = [
     "Journal Title", "Abbrev", "Publisher", "Journal URL", "RSS Feed", "Online ISSN", "Print ISSN", "Status",
@@ -108,12 +108,25 @@ def test_crossref_query_uses_max_rows_and_select():
 def test_title_exclusions_from_project_config():
     patterns = load_title_exclusions(load_config())
     for title in ["Editorial Board", "ISSUE INFORMATION", "Issue Information ‐ TOC", "ANNOUNCEMENTS",
-                  "AMERICAN FINANCE ASSOCIATION", "Acknowledgement", "2025 Excellence in Refereeing"]:
+                  "AMERICAN FINANCE ASSOCIATION", "Acknowledgement", "2025 Excellence in Refereeing",
+                  "Book Review", "Book Reviews", "Front Matter", "Frontmatter", "Author Index Volume 61 (2026)",
+                  "CAR 2026 Reviewer Recognition / Reconnaissance des réviseurs 2026 de RCC",
+                  "The Journal of International Accounting, Auditing and Taxation (JIAAT) excellence in reviewing 2025"]:
         assert is_excluded_title(title, patterns), title
     # 訂正記事・通常の論文・誌名を含む論文タイトルは除外しない
     for title in ["Erratum to: Audit fees", "Corrigendum", "Editorial board independence and earnings quality",
-                  "The American Finance Association at 85"]:
+                  "The American Finance Association at 85", "Book reviews and analyst reputation",
+                  "The Handbook of Experimental Economics: A Review Essay."]:
         assert not is_excluded_title(title, patterns), title
+
+
+def test_project_journal_list_has_no_book_series():
+    # 書籍シリーズ（CrossRefの種別が book-series）は論文誌ではないため対象外
+    journals = load_journals_from_excel(get_project_root() / "Accounting_Journals_URL_List.xlsx")
+    names = {j.name for j in journals}
+    assert len(journals) == len(names) == 65
+    assert not names & {"Advances in Accounting Behavioral Research", "Advances in Management Accounting"}
+    assert {"Advances in Accounting", "Foundations and Trends in Accounting"} <= names
 
 
 def test_get_recent_papers_applies_title_exclusion_and_lag_guard(tmp_path):

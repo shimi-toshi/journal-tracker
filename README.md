@@ -52,8 +52,6 @@
 | Accounting and Finance | A&F | A | 2 | Q2 | Q2 |
 | Accounting in Europe | AIE | A | 2 | Q2 | Q1 |
 | Advances in Accounting | AiA | A | 2 | Q3 | Q2 |
-| Advances in Accounting Behavioral Research | AABR | A | 2 | - | - |
-| Advances in Management Accounting | AMA | A | 2 | - | - |
 | International Journal of Accounting Information Systems | IJAIS | A | 2 | Q1 | Q1 |
 | International Journal of Auditing | IJA | A | 2 | Q2 | - |
 | Journal of Contemporary Accounting and Economics | JCAE | A | 2 | Q2 | - |

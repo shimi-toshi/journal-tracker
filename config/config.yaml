@@ -43,11 +43,15 @@ filter:
     - '^announcements?$'
     - '^american finance association$'
     - '^acknowledge?ments?$'
-    - '^(front|back) matter$'
+    - '^(front|back) ?matter$'
     - '^masthead$'
     - '^table of contents$'
     - '^call for papers\b'
     - '^\d{4} excellence in refereeing$'
     - '^\d{4} report to readers$'
+    - '^book reviews?$'
+    - '^author index\b'
+    - '.*\breviewer recognition\b'
+    - '.*\bexcellence in reviewing \d{4}$'
 
 google_analytics: G-QJXZKZBS7D
