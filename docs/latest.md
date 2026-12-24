@@ -1,21 +1,12 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-24 09:24 (JST)
-- 対象: 2026-12-18 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 79件 / 全67誌
+- 生成日時: 2026-12-25 01:57 (JST)
+- 対象: 2026-12-19 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 70件 / 全68誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
-## Journal of Accounting and Economics (ABDC A* / ABS 4*)
-
-- Costly dissent and information transmission — Davide Cianciaruso, Ilan Guttman, Iván Marinovic (2026/12/01) https://doi.org/10.1016/j.jacceco.2026.101971
-
-## Journal of Accounting Research (ABDC A* / ABS 4*)
-
-- In the Room Where It Happens: A Field Study of Corporate Tax Lobbying — Erik L. Beardsley, William A. Ciconte, Christie Hayne, Benjamin Osswald (2026/12/16) https://doi.org/10.1111/1475-679x.70098
-
 ## The Accounting Review (ABDC A* / ABS 4*)
 
-- The Dynamic Effects of Demand and Supply Disturbances on the Aggregate Earnings-Returns Relation — Ahmed M. Abdalla, Jose M. Carabias (2026/12/01) https://doi.org/10.2308/tar-2024-0724
 - Regulating Insider Trading Through Delay and Disclosure: Evidence from Rule 10b5-1 Reform — Francois Brochet, Erin Henry, Ying Huang, Alan Jagolinzer, Caleb Rawson (2026/12/01) https://doi.org/10.2308/tar-2025-0484
 
 ## Contemporary Accounting Research (ABDC A* / ABS 4)
@@ -23,11 +14,6 @@
 - Divided Comfort Across the Audit Hierarchy: An Ethnographic Study of Carbon Emissions Limited Assurance — Camille Gaudy, Erica Pimentel, Bertrand Malsch, Charles H. Cho (2026/12/23) https://doi.org/10.1111/1911-3846.70108
 - The Trust Dilemma: Do CEO Vulnerability Disclosures Attract or Alarm Individual Investors? — Farzaneh Mahmoudi, Nick Seybert (2026/12/22) https://doi.org/10.1111/1911-3846.70112
 - Communicating ESG Outcomes to Employees: The Role of Language Formality in Shaping Employee–Firm Relationships — Kathryn Brightbill, Zhiping (Kyle) Mao, Todd Thornock (2026/12/21) https://doi.org/10.1111/1911-3846.70110
-- CAR 2026 Reviewer Recognition / Reconnaissance des réviseurs 2026 de RCC (2026/12/01) https://doi.org/10.1111/1911-3846.70106
-
-## Review of Accounting Studies (ABDC A* / ABS 4)
-
-- Incongruent CEO facial expressions and analyst forecast dispersion — Elizabeth Blankespoor, Mingming Ji, Jeffrey Ng, Jingran Zhao (2026/12/17) https://doi.org/10.1007/s11142-026-10002-3
 
 ## Accounting Auditing and Accountability Journal (ABDC A* / ABS 3)
 
@@ -53,10 +39,6 @@
 
 - The effect of the National Association of Insurance Commissioners’ Model Audit Rule on the loss reserve quality of private insurers\* — Jiang Cheng, Jinfeng Gao, Tzuting Lin, Jeffrey Ng (2026/12/19) https://doi.org/10.1080/09638180.2026.2779113
 
-## Abacus (ABDC A / ABS 3)
-
-- Artificial Intelligence and Human Agency in Knowledge Production: Being in the Loop is Not Being at the Helm — Panos N. Patatoukas (2026/12/17) https://doi.org/10.1111/abac.70073
-
 ## Accounting Horizons (ABDC A / ABS 3)
 
 - There Is No Carried Interest Loophole — Steven Utke (2026/12/01) https://doi.org/10.2308/horizons-2026-006
@@ -70,14 +52,15 @@
 - Selective responsiveness in private standard-setting: Evidence from the FASB crypto asset standard — Stefania Mierlita, Adriana Tiron-Tudor, Francesca Manes Rossi (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107503
 - The spill-over effects of listed companies' mandatory auditor rotation rule on group subsidiaries — Elena Cantù, Maria Elena Olante, Angela Pettinicchio, Alessandra Scimeca (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107502
 - The extent and impact of loan loss provisioning discretion within the U.S. credit union industry — Steven E. Kozlowski, M. Kabir Hassan, Alec Melotto, José Antonio Pérez-Amuedo (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107505
+- Embracing Digital Technologies in Accounting Research: A Review — Tracie Frost, Lixin (Nancy) Su, Muktak Tripathi, Tongzhou Zhou (2027/01/01) https://doi.org/10.1016/j.jaccpubpol.2026.107500
 
 ## Journal of Accounting Literature (ABDC A / ABS 3)
 
+- Accounting for individual carbon emissions: measurement challenges, behavioral control mechanisms and research agenda — Robert Wood, Danielle Kent, Yin Liao, Di Bu, Lama Musleh, Luke Borgnolo (2026/12/25) https://doi.org/10.1108/jal-05-2026-0280
 - Can analysts learn from difficult target setting? — Pengyu Yang, Hong Zhu, Suyao Liu, Nan Xia (2026/12/24) https://doi.org/10.1108/jal-03-2026-0175
 
 ## Journal of International Accounting, Auditing and Taxation (ABDC B / ABS 3)
 
-- Cost behavior under cash and accrual accounting: a study on cost asymmetry at the local government level — Vasilios-Christos Naoum, Sotirios Karatzimas, Paschalis Seretis (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100803
 - Exploring the disclosure of sustainability criteria in executive remuneration design: International evidence — Andrea Melis, Mariem Khalfaoui, Luigi Rombi (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100807
 - An organizing framework for causes of auditing deficiencies around the globe — Christine J. Nolder, Daniel Sunderland (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100806
 - Does managerial ability affect debt providers' assessment of R&D spending? — Khadija S. Almaghrabi (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100805
@@ -98,8 +81,11 @@
 ## Managerial Auditing Journal (ABDC A / ABS 2)
 
 - Auditor expertise in foreign accounting standards and audit quality — Baolei Qi, Fei Yan, Joseph H. Zhang (2026/12/24) https://doi.org/10.1108/maj-04-2026-5429
-- Climate risk and auditor-client mismatch: evidence from investor pressure and proactive audit upgrading — YongYuan Chen, Kung-Cheng Ho (2026/12/21) https://doi.org/10.1108/maj-02-2026-5275
 - The impact of non-accounting-related lawsuits against audit–clients on audit quality — Stavriana Hadjigavriel, James C. Hansen (2026/12/21) https://doi.org/10.1108/maj-04-2026-5383
+
+## Qualitative Research in Accounting and Management (ABDC A / ABS 2)
+
+- Management control systems in corporate start-ups: the role of institutional fields and organizational identity — Nils Kneussel, Thomas M. Fischer (2026/12/28) https://doi.org/10.1108/qram-09-2025-0246
 
 ## Accounting Research Journal (ABDC B / ABS 2)
 
@@ -112,7 +98,6 @@
 ## Journal of Accounting in Emerging Economies (ABDC B / ABS 2)
 
 - Key audit matters and audit timeliness under geopolitical disruption: evidence from an institutionally fragile market — Razan Namoura, Jawad Zaki Eleyan, Raed Abdelhaq, Muiz Abu Alia (2026/12/24) https://doi.org/10.1108/jaee-04-2026-0315
-- Virtual threads and real burdens: supply chains in digitalization and cost stickiness — Yongfei Han, Tiantian Wei (2026/12/21) https://doi.org/10.1108/jaee-03-2025-0152
 
 ## Sustainability Accounting, Management and Policy Journal (ABDC B / ABS 2)
 
@@ -120,17 +105,16 @@
 
 ## Journal of Finance (ABDC A* / ABS 4*)
 
+- 0DTE Option Pricing — FEDERICO M. BANDI, NICOLA FUSARI, ROBERTO RENÒ (2026/12/23) https://doi.org/10.1111/jofi.70112
 - Bad News Bankers: Evidence from Pre‐1914 Sovereign Debt Markets on Monitor Reputation and Contagion — SASHA INDARTE (2026/12/21) https://doi.org/10.1111/jofi.70111
 
 ## Journal of Financial Economics (ABDC A* / ABS 4*)
 
-- Majority voting in sovereign restructurings: The aggregation dilemma — Carlo Galli, Stéphane Guibaud (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104425
 - Investor activism and the green transition — Sebastian Gryglewicz, Simon Mayer, Erwan Morellec (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104427
 
 ## Review of Financial Studies (ABDC A* / ABS 4)
 
 - Lending by Servicing: Monetary Policy Transmission through Shadow Banks — Isha Agarwal, Malin Hu, Raluca A Roman, Keling Zheng (2026/12/21) https://doi.org/10.1093/rfs/hhag111
-- What Do Questions Reveal? The Detection, Recognition, and Implications of Topic-Specific Expertise in Capital Markets — Ling Cen, Yanru Han, Jarrad Harford (2026/12/16) https://doi.org/10.1093/rfs/hhag105
 
 ## Journal of Financial and Quantitative Analysis (ABDC A* / ABS 4)
 
@@ -138,18 +122,10 @@
 - Investigating Instruments with Meta-Regressions — N. Aaron Pancost, Garrett Schaller (2026/12/21) https://doi.org/10.1017/s0022109026103652
 - Individuals’ Equity Investment and Birth Order — Ranadeb Chaudhuri, Zoran Ivković, Andrei Simonov (2026/12/18) https://doi.org/10.1017/s0022109026103640
 
-## Review of Finance (ABDC A* / ABS 3)
-
-- Forecasting Realized Volatility from Option Prices: A Structural Approach — Kenichiro Shiraya, Tomohisa Yamakami, Akira Yamazaki (2026/12/17) https://doi.org/10.1093/rof/rfag061
-
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
 - The hidden costs of tax incentives: compliance frictions and imperfect take-up among small firms — Zhiqi Zhao, Xinyue Li, Xiaoyong Dai (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103130
 - Gender tenure gap and equity prices — Jaewan Bae, Jeewon Jang, Jangkoo Kang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103131
-
-## Journal of Banking and Finance (ABDC A* / ABS 3)
-
-- Risk aversion and asset market participation: Evidence from micro-level register data — Stig Vinther Møller, Erik Christian Montes Schütte, Tobias Skipper Soussi (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107891
 
 ## Financial Analysts Journal (ABDC A / ABS 3)
 
@@ -163,14 +139,10 @@
 - Localized natural disaster risk and corporate financing costs: Evidence from the primary bond market — Guowei Cai, Ruishan Zhang, Tianshuo Wang, Hongjie Fan (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103475
 - Ambiguity and asset pricing: Evidence from Chinese stock market — Hongquan Li, Zhihong Yi, Yang Yang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103469
 - Administrative monopoly regulation and executive excess compensation: Evidence from China's fair competition review system — Lirong Zhang, Weiping Li, Yunqi Xu, Zhanhao Liu (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103468
+- Corporate generative AI disclosure and asset mispricing — Yujia Liu, Chengxing Xie, Yiqing Lv, Zhijie Tong, Liang Wu (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103476
 
 ## Finance Research Letters (ABDC A / ABS 2)
 
-- The expected worst of 56: A sampling rule for expected shortfall — Kemal Guler (2027/01/01) https://doi.org/10.1016/j.frl.2026.111225
-- Local Policy Risk and Corporate Social Responsibility — Erdem Ucar, Aslihan Gizem Korkmaz (2026/12/01) https://doi.org/10.1016/j.frl.2026.111257
-- Silent implementation shortfall in LLM-written trading code — Siyu Wang, Yuecheng He, Varstern Yifan Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111219
-- Realistic entry prices turn apparent polymarket copy-trading profits into losses — Silviu Burz, Costin-Gabriel Chiru, Traian Rebedea (2026/12/01) https://doi.org/10.1016/j.frl.2026.111223
-- Talking up the next big thing? large language model disclosures in prospectuses and IPO pricing — Tianjie Gao, Xiangyu Zhang, Zhuming Chen (2026/12/01) https://doi.org/10.1016/j.frl.2026.111255
 - Global Supply Chain Pressures and Exchange Rates: A Structural VAR Analysis — Mohammad Nurul Hasan (2026/12/01) https://doi.org/10.1016/j.frl.2026.111259
 - Overconfidence, Gender, and AI Adoption Intentions — Woohee Choi, Liu Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111258
 - Green bond standards and issuance pricing: when voluntary commitment becomes mandatory — Jichen Yang, Ye Ji (2026/12/01) https://doi.org/10.1016/j.frl.2026.111260
@@ -185,3 +157,13 @@
 - Corrigendum to ‘The impact of financial openness on regional economic growth: the mediating role of foreign trade’ \[Finance Research Letters (86) Part D 108599\] — Shuang Liu, Yuchen Li, Kang Huang, Chunzi Zhao, Guangyi Jin (2026/12/01) https://doi.org/10.1016/j.frl.2026.111148
 - Disagreement in ESG Ratings and Supply-Chain Trade Credit Financing: Assessing the Value of Environmental Courts — JingChao Zhao (2026/12/01) https://doi.org/10.1016/j.frl.2026.111272
 - Flexible employment and corporate value creation efficiency: A venture capital perspective? — Lina Hao, Xiaofeng Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111271
+- How the integration of data intelligence and security technologies empowers cross-border trade facilitation? — Heqi Zeng, Li Wen (2026/12/01) https://doi.org/10.1016/j.frl.2026.111270
+- Perceived fee fairness beyond scheduled fees: Evidence from customer-owned financial institutions — Aziz Hayat, Monica Keneley, Hassan Naqvi, Dianne Thomson (2026/12/01) https://doi.org/10.1016/j.frl.2026.111251
+
+## Management Science (ABDC A* / ABS 4*)
+
+- The Aggregated Equity Risk Premium — Vitor Azevedo, Christoph Riedersberger, Mihail Velikov (2026/12/24) https://doi.org/10.1287/mnsc.2025.01613
+
+## Strategic Management Journal (ABDC A* / ABS 4*)
+
+- Stakeholder orientation and the odds of being acquired — Emanuele L. M. Bettinazzi, Olga Hawn (2026/12/23) https://doi.org/10.1002/smj.70166
