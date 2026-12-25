@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-25 01:57 (JST)
-- 対象: 2026-12-19 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 70件 / 全68誌
+- 生成日時: 2026-12-25 09:18 (JST)
+- 対象: 2026-12-19 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 86件 / 全68誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -64,6 +64,7 @@
 - Exploring the disclosure of sustainability criteria in executive remuneration design: International evidence — Andrea Melis, Mariem Khalfaoui, Luigi Rombi (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100807
 - An organizing framework for causes of auditing deficiencies around the globe — Christine J. Nolder, Daniel Sunderland (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100806
 - Does managerial ability affect debt providers' assessment of R&D spending? — Khadija S. Almaghrabi (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100805
+- Dividend-withholding taxes, income shifting, and the location of intermediate subsidiaries — Harald J. Amberger, Silke Rünger (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100808
 
 ## Journal of Management Accounting Research (ABDC A* / ABS 2)
 
@@ -72,6 +73,10 @@
 ## Accounting and Finance (ABDC A / ABS 2)
 
 - Seeing Is Believing? Evidence From the Relationship Between Underwriter Reputation and IPO Pricing — Rui Jing, Can Li, Hongquan Zhu (2026/12/18) https://doi.org/10.1111/acfi.70322
+
+## Journal of Contemporary Accounting and Economics (ABDC A / ABS 2)
+
+- Government accounting supervision and institutional holdings — Lin Zhang, Yan Lin, Ye Zhou (2026/12/01) https://doi.org/10.1016/j.jcae.2026.100625
 
 ## Journal of Management Control (ABDC A / ABS 2)
 
@@ -122,10 +127,19 @@
 - Investigating Instruments with Meta-Regressions — N. Aaron Pancost, Garrett Schaller (2026/12/21) https://doi.org/10.1017/s0022109026103652
 - Individuals’ Equity Investment and Birth Order — Ranadeb Chaudhuri, Zoran Ivković, Andrei Simonov (2026/12/18) https://doi.org/10.1017/s0022109026103640
 
+## Review of Finance (ABDC A* / ABS 3)
+
+- The Impact of a Climate Shock on Credit Markets: El Niño and U.S. Banks — Filippo De Marco, Nicola Limodio (2026/12/24) https://doi.org/10.1093/rof/rfag065
+
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
 - The hidden costs of tax incentives: compliance frictions and imperfect take-up among small firms — Zhiqi Zhao, Xinyue Li, Xiaoyong Dai (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103130
 - Gender tenure gap and equity prices — Jaewan Bae, Jeewon Jang, Jangkoo Kang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103131
+
+## Journal of Banking and Finance (ABDC A* / ABS 3)
+
+- When Gold Meets Copper: A Comprehensive Look at the Informative Role of the Relative Value of Gold on Global Stock Markets — Tai-Yong Roh, Donghoon Kim, Sun-Joong Yoon, Yu You (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107903
+- Liquidity Providers in “Extreme” Periods: High-Frequency Machines vs. Human Electronic and Floor Traders — Vikas Raman, Michel A. Robe, Pradeep K. Yadav (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107901
 
 ## Financial Analysts Journal (ABDC A / ABS 3)
 
@@ -140,6 +154,7 @@
 - Ambiguity and asset pricing: Evidence from Chinese stock market — Hongquan Li, Zhihong Yi, Yang Yang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103469
 - Administrative monopoly regulation and executive excess compensation: Evidence from China's fair competition review system — Lirong Zhang, Weiping Li, Yunqi Xu, Zhanhao Liu (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103468
 - Corporate generative AI disclosure and asset mispricing — Yujia Liu, Chengxing Xie, Yiqing Lv, Zhijie Tong, Liang Wu (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103476
+- Finance without exotic risk: Evidence from Australia — Mardy Chiah, Philip Gharghori, Haiying Yin (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103477
 
 ## Finance Research Letters (ABDC A / ABS 2)
 
@@ -159,10 +174,20 @@
 - Flexible employment and corporate value creation efficiency: A venture capital perspective? — Lina Hao, Xiaofeng Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111271
 - How the integration of data intelligence and security technologies empowers cross-border trade facilitation? — Heqi Zeng, Li Wen (2026/12/01) https://doi.org/10.1016/j.frl.2026.111270
 - Perceived fee fairness beyond scheduled fees: Evidence from customer-owned financial institutions — Aziz Hayat, Monica Keneley, Hassan Naqvi, Dianne Thomson (2026/12/01) https://doi.org/10.1016/j.frl.2026.111251
+- Fintech and bank credit expansion: Dual perspectives of governance efficiency and regulatory constraints — Siyu Wang, Xiangbin Liu, Lizhi Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111286
+- Corporate Biodiversity Investment, Financial Innovation, and Firm Economic Performance: Evidence from China — Jing Meng, Ting Liang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111285
+- Beyond the 2 Percent Rule: CSR Overspending, Ownership Governance and Debt Financing — Jagriti Srivastava, Sandeep Yadav (2026/12/01) https://doi.org/10.1016/j.frl.2026.111283
+- Corporate financialization, CEO power, and internal pay disparity: The moderating role of financial asset allocation — Na Jia, Huijuan Zhao (2026/12/01) https://doi.org/10.1016/j.frl.2026.111282
+- State capital reform and joint patenting by Chinese state-owned enterprises — Libin Ma, Yantuo Mei (2026/12/01) https://doi.org/10.1016/j.frl.2026.111274
+- Who can be the boss? Cumulative advantage and the allocation of syndicate leadership in corporate venture capital — Yi Tan, Jiaqi Tian, Chon Kit Leng (2026/12/01) https://doi.org/10.1016/j.frl.2026.111276
+- Operational AI Application Disclosure and Working Capital Management: Evidence from Chinese Listed Firms — Jiarun Sheng, Jinwu Xiong (2026/12/01) https://doi.org/10.1016/j.frl.2026.111281
+- Bank deregulation and labor market transitions by race and gender — Ejindu S. Ume (2026/12/01) https://doi.org/10.1016/j.frl.2026.111252
+- Do Cryptocurrency Regulatory Policies Reduce Financial Market Risk? — Zhaomei Wu, Yahong Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111280
 
 ## Management Science (ABDC A* / ABS 4*)
 
 - The Aggregated Equity Risk Premium — Vitor Azevedo, Christoph Riedersberger, Mihail Velikov (2026/12/24) https://doi.org/10.1287/mnsc.2025.01613
+- Dancing to the Same Tune: Commonality in Securities Lending Fees — Spencer Andrews, Christian Lundblad, Adam Reed (2026/12/24) https://doi.org/10.1287/mnsc.2024.07802
 
 ## Strategic Management Journal (ABDC A* / ABS 4*)
 
