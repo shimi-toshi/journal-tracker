@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-26 09:02 (JST)
-- 対象: 2026-12-20 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 78件 / 全68誌
+- 生成日時: 2026-12-27 08:42 (JST)
+- 対象: 2026-12-21 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 84件 / 全68誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -21,17 +21,14 @@
 
 ## British Accounting Review (ABDC A* / ABS 3)
 
-- Finding a Middle Ground: The Effect of Comply-or-Explain Regulation on Managers’ ESG Risk Disclosures — Abdifatah Ahmed Haji, Paul James Coram, Indrit Troshani (2026/12/01) https://doi.org/10.1016/j.bar.2026.102013
 - The economic effect of IFRS 9 on loan pricing: Evidence from loan-level data — Antonio Arfè, Marco Maria Mattei, Matteo Merlo, Petya Platikanova (2026/12/01) https://doi.org/10.1016/j.bar.2026.102010
 - Who Is Paying the Price? Spillover Effects of Legal Protection of Trade Secrets on Corporate Investment — Yi Shi, Haiyan Jiang, Carl Shen (2026/12/01) https://doi.org/10.1016/j.bar.2026.102012
 
 ## Journal of Business Finance & Accounting (ABDC A* / ABS 3)
 
+- The Effect of Trademark Protection on Corporate Strategic Decisions: New Evidence from Corporate Tax Planning — Yani Li, Hanzhong Shi, Kaishu Wu, Qiang Wu, Xin Yang (2026/12/26) https://doi.org/10.1111/jbfa.70104
+- Multilevel Competition and External Analyst Recruitment — Sicen Chen, Siyi Liu, Yidan Mao, Xuemei Tang (2026/12/26) https://doi.org/10.1111/jbfa.70105
 - Equity Issuance and Cash Savings: The Priming‐the‐Pump View — Heejung Choi, Sadok El Ghoul, Omrane Guedhami, Hyunseok Kim, Jungwon Suh (2026/12/23) https://doi.org/10.1111/jbfa.70099
-
-## The European Accounting Review (ABDC A* / ABS 3)
-
-- The effect of the National Association of Insurance Commissioners’ Model Audit Rule on the loss reserve quality of private insurers\* — Jiang Cheng, Jinfeng Gao, Tzuting Lin, Jeffrey Ng (2026/12/19) https://doi.org/10.1080/09638180.2026.2779113
 
 ## Critical Perspectives on Accounting (ABDC A / ABS 3)
 
@@ -52,14 +49,12 @@
 
 - Does managerial ability affect debt providers' assessment of R&D spending? — Khadija S. Almaghrabi (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100805
 - Dividend-withholding taxes, income shifting, and the location of intermediate subsidiaries — Harald J. Amberger, Silke Rünger (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100808
+- Do supervisor-subordinate social ties influence individual auditors' promotion to partner? Evidence from Chinese audit firms — Qiyuan Liu, Weize Huang (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100810
+- Peer firms' uncertainty tone and stock price synchronicity — Yuxuan Ma, Xin Deng, Kai Yao (2026/12/01) https://doi.org/10.1016/j.intaccaudtax.2026.100809
 
 ## Journal of Management Accounting Research (ABDC A* / ABS 2)
 
 - When Do Managers Utilize AI-Generated Performance Evaluations, and Why? The Effects of Descriptive Norms of Peer AI Usage and AI Advice Consistency — Yunshil Cha (2026/12/01) https://doi.org/10.2308/jmar-2025-089
-
-## Accounting and Finance (ABDC A / ABS 2)
-
-- Seeing Is Believing? Evidence From the Relationship Between Underwriter Reputation and IPO Pricing — Rui Jing, Can Li, Hongquan Zhu (2026/12/18) https://doi.org/10.1111/acfi.70322
 
 ## Journal of Contemporary Accounting and Economics (ABDC A / ABS 2)
 
@@ -78,6 +73,7 @@
 ## Qualitative Research in Accounting and Management (ABDC A / ABS 2)
 
 - Management control systems in corporate start-ups: the role of institutional fields and organizational identity — Nils Kneussel, Thomas M. Fischer (2026/12/28) https://doi.org/10.1108/qram-09-2025-0246
+- Controlling the controllers: auditing regulatory performance — Jacob Kringen, Ole Andreas Engen (2026/12/28) https://doi.org/10.1108/qram-07-2025-0167
 
 ## Accounting Research Journal (ABDC B / ABS 2)
 
@@ -85,7 +81,12 @@
 
 ## International Journal of Accounting and Information Management (ABDC B / ABS 2)
 
+- Does coordinated IFRS and ISA adoption attract foreign direct investment? Cross-country evidence from adopter cohorts — Serhat Şamil, Emin Ahmet Kaplan (2026/12/28) https://doi.org/10.1108/ijaim-08-2026-0300
 - Do bond ratings reflect climate risk? Evidence from China’s bond market — Jingyi Guan, Xiaoyi Zhuang, Jiazhuo Wang (2026/12/24) https://doi.org/10.1108/ijaim-09-2025-0319
+
+## Journal of Accounting & Organizational Change (ABDC B / ABS 2)
+
+- Is there ESG without governance? A critical perspective — Chrysavgi Mitsi, Evangelos Chytis, Augustinos Dimitras (2026/12/29) https://doi.org/10.1108/jaoc-12-2025-0535
 
 ## Journal of Accounting in Emerging Economies (ABDC B / ABS 2)
 
@@ -111,17 +112,19 @@
 
 ## Review of Finance (ABDC A* / ABS 3)
 
+- The Hedging Cost Channel of Monetary Policy Transmission: Evidence from Cross-Border Bond Flows — Ahmed Ahmed, Boris Hofmann, Martin Schmitz (2026/12/26) https://doi.org/10.1093/rof/rfag062
 - The Impact of a Climate Shock on Credit Markets: El Niño and U.S. Banks — Filippo De Marco, Nicola Limodio (2026/12/24) https://doi.org/10.1093/rof/rfag065
 
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
-- Gender tenure gap and equity prices — Jaewan Bae, Jeewon Jang, Jangkoo Kang (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103131
+- Employee flight risk and capital structure decisions — Maryam Fathollahi, Sandy Klasa, Hernán Ortiz-Molina (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103134
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
 
 - When Gold Meets Copper: A Comprehensive Look at the Informative Role of the Relative Value of Gold on Global Stock Markets — Tai-Yong Roh, Donghoon Kim, Sun-Joong Yoon, Yu You (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107903
 - Liquidity Providers in “Extreme” Periods: High-Frequency Machines vs. Human Electronic and Floor Traders — Vikas Raman, Michel A. Robe, Pradeep K. Yadav (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107901
 - Know your (holding) limits: CBDC, financial stability, and central bank reliance — Barbara Meller, Oscar Soons (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107899
+- Bank Credit Policies and Corporate Green Investments: Evidence from China — Weixiang Zhao, Yankun Xu, Yu Qi (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107905
 
 ## Financial Analysts Journal (ABDC A / ABS 3)
 
@@ -129,7 +132,6 @@
 
 ## Pacific Basin Finance Journal (ABDC A / ABS 2)
 
-- Inclusive finance and household life satisfaction in China: Evidence from the China Household Finance Survey and news-based big data — Bo Zhang, Xiangrong Wang, Lanbiao Liu, Yedong Wang, Xuyang Zhang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103472
 - Investor heterogeneity and high-frequency order imbalance volatility: Evidence from Taiwan — Hong-Gia Huang, Ching-Chi Hsu, Wei-Che Tsai (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103474
 - Localized natural disaster risk and corporate financing costs: Evidence from the primary bond market — Guowei Cai, Ruishan Zhang, Tianshuo Wang, Hongjie Fan (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103475
 - Ambiguity and asset pricing: Evidence from Chinese stock market — Hongquan Li, Zhihong Yi, Yang Yang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103469
@@ -142,6 +144,7 @@
 ## Finance Research Letters (ABDC A / ABS 2)
 
 - Why a closed-form American put formula fails — Neeraj Katewa, Ayushi Singh, Sunanda Katewa (2027/01/01) https://doi.org/10.1016/j.frl.2026.111256
+- The gap between BITVX and DVOL: Evidence from Bitcoin ETF options — Zhangxin (Frank) Liu (2027/01/01) https://doi.org/10.1016/j.frl.2026.111253
 - Extreme Climate Shocks and the Financial Linkage of International Food Prices — Ru Wang, Dong Han (2026/12/01) https://doi.org/10.1016/j.frl.2026.111263
 - Urban Investment Bonds and Maturity Mismatch in Investment and Financing of Real Enterprises — Zhenyu Chen, Yu Chen, Yang Hu (2026/12/01) https://doi.org/10.1016/j.frl.2026.111262
 - A closed-form solution for the length of Endogenous credit cycles — Hao Wang, Xiaohao Liang, Zijian Feng, Yougui Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111240
