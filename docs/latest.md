@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2026-12-27 08:42 (JST)
-- 対象: 2026-12-21 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 84件 / 全68誌
+- 生成日時: 2026-12-28 08:53 (JST)
+- 対象: 2026-12-22 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 91件 / 全68誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -21,7 +21,6 @@
 
 ## British Accounting Review (ABDC A* / ABS 3)
 
-- The economic effect of IFRS 9 on loan pricing: Evidence from loan-level data — Antonio Arfè, Marco Maria Mattei, Matteo Merlo, Petya Platikanova (2026/12/01) https://doi.org/10.1016/j.bar.2026.102010
 - Who Is Paying the Price? Spillover Effects of Legal Protection of Trade Secrets on Corporate Investment — Yi Shi, Haiyan Jiang, Carl Shen (2026/12/01) https://doi.org/10.1016/j.bar.2026.102012
 
 ## Journal of Business Finance & Accounting (ABDC A* / ABS 3)
@@ -33,6 +32,7 @@
 ## Critical Perspectives on Accounting (ABDC A / ABS 3)
 
 - Countering the counter account: remedy without recourse after the Foxconn suicides — Claire Deng, Eija Vinnari (2027/06/01) https://doi.org/10.1016/j.cpa.2026.102902
+- Ignorance and governance by numbers: the case of the Orpea scandal — Yves Habran, Régis Martineau, Elise Berlinski (2027/06/01) https://doi.org/10.1016/j.cpa.2026.102903
 
 ## Journal of Accounting and Public Policy (ABDC A* / ABS 3)
 
@@ -140,6 +140,8 @@
 - Finance without exotic risk: Evidence from Australia — Mardy Chiah, Philip Gharghori, Haiying Yin (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103477
 - Wealth, heterogeneous returns, and portfolio choice: Evidence and theory — Runliang Li, Mingwei Ji, Hang Sun (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103473
 - Routine regulatory oversight and corporate debt default risk — Yang Wang, Hongling Han, Guowan Yan, Ying Wang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103478
+- Boardroom gender diversity and dividend payouts in Japan's bank-based financial system: A pre-registered study — Hideaki Sakawa, Naoki Watanabel, Junjian Gu, Searat Ali (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103480
+- Tax transparency regulation and stock price crash risk: Evidence from China's country-by-country reporting rule — Chonghui Jiang, Zhongwen Li, Cunxing Xiao (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103479
 
 ## Finance Research Letters (ABDC A / ABS 2)
 
@@ -169,6 +171,11 @@
 - Tax cuts and fee reductions: Empowering the development of new-quality productivity of listed enterprises — Lingchong Kong, Xiaofeng Zhang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111287
 - Institutional risk and Chinese digital trade performance: The dual mediating roles of blockchain platform innovation and enterprise digital capability reconstruction — Qingtong Wang, Hao Yan (2026/12/01) https://doi.org/10.1016/j.frl.2026.111278
 - Acting local, thinking global: How home-country environmental courts influence multinationals’ transnational climate perception? — Yan Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111290
+- Consumer Preferences, Marketing Investment Efficiency, and Corporate Stock Liquidity — Suhao Li, Yi Zhou, Chunlu Sun, Shizheng Huang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111295
+- Environmental inspections and ESG disclosure credibility: Evidence from corporate recidivism — Minzhi Deng, Yifan Shi, Yizhen Qiao, Ziyang Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111296
+- Financial Literacy, Credit Availability, and Rural Households' Vulnerability to Poverty — Zhiyi Xu, Bingwu Liao (2026/12/01) https://doi.org/10.1016/j.frl.2026.111293
+- Headwind subsidies: Has the US-China trade friction intensified corporate R&D manipulation? — Xiaofei Zhen, Yiyang Zhou (2026/12/01) https://doi.org/10.1016/j.frl.2026.111292
+- The real-to-virtual transition and human capital structure distortion: The role of the skill premium — Wen Suo, Jin Zhang, Yulin Li, Jun Gou, Ziying An (2026/12/01) https://doi.org/10.1016/j.frl.2026.111294
 
 ## Management Science (ABDC A* / ABS 4*)
 
