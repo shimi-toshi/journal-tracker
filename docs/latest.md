@@ -1,7 +1,7 @@
 # Accounting & Finance Journal Tracker — 直近7日の新着論文
 
-- 生成日時: 2027-01-01 10:25 (JST)
-- 対象: 2026-12-26 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 86件 / 全68誌
+- 生成日時: 2027-01-02 10:13 (JST)
+- 対象: 2026-12-27 以降に本サイトが新規取得した論文（CrossRef初回登録ベース） 83件 / 全68誌
 - 形式: 誌ごとに「タイトル — 著者 (公表日) DOI」。公表日が月のみの論文は日=01で表示
 - アブストラクト・ランク・直近30日分は https://shimi-toshi.github.io/journal-tracker/papers.json を参照
 
@@ -21,7 +21,6 @@
 
 ## Critical Perspectives on Accounting (ABDC A / ABS 3)
 
-- Countering the counter account: remedy without recourse after the Foxconn suicides — Claire Deng, Eija Vinnari (2027/06/01) https://doi.org/10.1016/j.cpa.2026.102902
 - Ignorance and governance by numbers: the case of the Orpea scandal — Yves Habran, Régis Martineau, Elise Berlinski (2027/06/01) https://doi.org/10.1016/j.cpa.2026.102903
 
 ## Journal of Accounting and Public Policy (ABDC A* / ABS 3)
@@ -89,6 +88,7 @@
 ## Journal of Financial Economics (ABDC A* / ABS 4*)
 
 - Shared culture and technological innovation: Evidence from corporate R&D teams — Tristan Fitzgerald, Xiaoding Liu (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104426
+- Bankruptcy protection and selection in unsecured credit markets: Evidence from a fintech lender — Fabrizio Core, Markus Parlaska, Marco Pelosi (2027/01/01) https://doi.org/10.1016/j.jfineco.2026.104432
 
 ## Review of Finance (ABDC A* / ABS 3)
 
@@ -96,18 +96,16 @@
 
 ## Journal of Corporate Finance (ABDC A* / ABS 3)
 
+- Trust, corporate ownership, and control — Leo Liu, Fariborz Moshirian, Bohui Zhang, Xueting Zhang (2027/01/01) https://doi.org/10.1016/j.jcorpfin.2026.103132
 - Employee flight risk and capital structure decisions — Maryam Fathollahi, Sandy Klasa, Hernán Ortiz-Molina (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103134
 - Capital structure, debt contracting, and creditor takeover threats through credit bidding — Xin Fan (2026/12/01) https://doi.org/10.1016/j.jcorpfin.2026.103133
 
 ## Journal of Banking and Finance (ABDC A* / ABS 3)
 
-- Know your (holding) limits: CBDC, financial stability, and central bank reliance — Barbara Meller, Oscar Soons (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107899
 - Bank Credit Policies and Corporate Green Investments: Evidence from China — Weixiang Zhao, Yankun Xu, Yu Qi (2026/12/01) https://doi.org/10.1016/j.jbankfin.2026.107905
 
 ## Pacific Basin Finance Journal (ABDC A / ABS 2)
 
-- Wealth, heterogeneous returns, and portfolio choice: Evidence and theory — Runliang Li, Mingwei Ji, Hang Sun (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103473
-- Routine regulatory oversight and corporate debt default risk — Yang Wang, Hongling Han, Guowan Yan, Ying Wang (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103478
 - Boardroom gender diversity and dividend payouts in Japan's bank-based financial system: A pre-registered study — Hideaki Sakawa, Naoki Watanabel, Junjian Gu, Searat Ali (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103480
 - Tax transparency regulation and stock price crash risk: Evidence from China's country-by-country reporting rule — Chonghui Jiang, Zhongwen Li, Cunxing Xiao (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103479
 - Do large language models overvalue AI narratives? — Qilin Qin, Yueguo Chen (2026/12/01) https://doi.org/10.1016/j.pacfin.2026.103482
@@ -122,12 +120,11 @@
 
 ## Finance Research Letters (ABDC A / ABS 2)
 
-- Why a closed-form American put formula fails — Neeraj Katewa, Ayushi Singh, Sunanda Katewa (2027/01/01) https://doi.org/10.1016/j.frl.2026.111256
 - The gap between BITVX and DVOL: Evidence from Bitcoin ETF options — Zhangxin (Frank) Liu (2027/01/01) https://doi.org/10.1016/j.frl.2026.111253
 - Northbound trading disclosure and suspected closing-price manipulation — Yangfa Chen, Jiayinghui Ren, Mengying Hua (2027/01/01) https://doi.org/10.1016/j.frl.2026.111261
-- Tax cuts and fee reductions: Empowering the development of new-quality productivity of listed enterprises — Lingchong Kong, Xiaofeng Zhang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111287
-- Institutional risk and Chinese digital trade performance: The dual mediating roles of blockchain platform innovation and enterprise digital capability reconstruction — Qingtong Wang, Hao Yan (2026/12/01) https://doi.org/10.1016/j.frl.2026.111278
-- Acting local, thinking global: How home-country environmental courts influence multinationals’ transnational climate perception? — Yan Wang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111290
+- Forecasting Chinese Commodity Prices with Multiscale Deep Learning — Huiming Zhu, Xuandong Zhu, Yinghua Ren, Tian Zeng (2027/01/01) https://doi.org/10.1016/j.frl.2027.111320
+- Futures and options trading around USDA reports: Volume dynamics and return predictability — Hao Cheng, Tianyang Zhang (2027/01/01) https://doi.org/10.1016/j.frl.2026.111279
+- Fair fees of American-type surrender and guarantee — Hangsuck Lee, Aye Thinzar Zaw, Hongjun Ha (2027/01/01) https://doi.org/10.1016/j.frl.2026.111273
 - Consumer Preferences, Marketing Investment Efficiency, and Corporate Stock Liquidity — Suhao Li, Yi Zhou, Chunlu Sun, Shizheng Huang (2026/12/01) https://doi.org/10.1016/j.frl.2026.111295
 - Environmental inspections and ESG disclosure credibility: Evidence from corporate recidivism — Minzhi Deng, Yifan Shi, Yizhen Qiao, Ziyang Li (2026/12/01) https://doi.org/10.1016/j.frl.2026.111296
 - Financial Literacy, Credit Availability, and Rural Households' Vulnerability to Poverty — Zhiyi Xu, Bingwu Liao (2026/12/01) https://doi.org/10.1016/j.frl.2026.111293
